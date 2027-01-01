@@ -1,0 +1,609 @@
+{
+  "links": [
+    {
+      "label": "Cómo funciona"
+    },
+    {
+      "label": "El recorrido"
+    },
+    {
+      "label": "Lo que se necesita"
+    },
+    {
+      "label": "Instalar"
+    }
+  ],
+  "footerLine": "Simplifica la manufactura. Hazla fácil, hazla intuitiva, haz que pase.",
+  "hero": {
+    "eyebrow": "Gratis y de código abierto · hecha para plantas pequeñas y medianas",
+    "eyebrowPhone": "Gratis y de código abierto",
+    "headline": "El mismo atasco. La misma línea. Tercera vez esta semana.",
+    "lead": "Y nadie anotó qué lo resolvió la última vez. {{aPP_NAME}} es una app gratuita para el piso de la planta que sí lo recuerda, para que el siguiente arreglo tome minutos y veas qué problema hay que resolver de raíz.",
+    "cta": "Haz el recorrido de 2 minutos",
+    "install": "o instálalo en tu propio servidor",
+    "checks": [
+      "Sin registrarte",
+      "Teléfono, tableta o PC",
+      "Tus datos se quedan en tu servidor"
+    ],
+    "phoneNote": "Sin registrarte · funciona en este teléfono",
+    "steps": [
+      {
+        "title": "Repórtalo",
+        "tag": "3 toques"
+      },
+      {
+        "title": "Resuélvelo",
+        "tag": "Ya pasó antes"
+      },
+      {
+        "title": "Resuélvelo de raíz",
+        "tag": "Últimas 13 semanas"
+      }
+    ],
+    "useFix": "Usar esta solución",
+    "useFixNote": "Luego anota qué hiciste y por qué falló",
+    "source": "De la planta de demostración,"
+  },
+  "problems": {
+    "heading": "¿Te suena?",
+    "lead": "Si en tu planta pasan dos de estas, vale la pena darle dos minutos.",
+    "cards": [
+      {
+        "text": "Una línea se para a las 2 a. m. y el único técnico que conoce esa máquina está dormido en su casa."
+      },
+      {
+        "text": "El mismo atasco vuelve cada semana y nadie sabe decir qué lo resolvió la última vez."
+      },
+      {
+        "text": "Preguntas qué falló en la Línea 2 la semana pasada y te dan tres respuestas distintas."
+      },
+      {
+        "text": "El mantenimiento preventivo vive en una hoja de cálculo, así que se atrasa en cuanto la planta se llena de trabajo."
+      }
+    ],
+    "strip": "{{aPP_NAME}} le da a cada problema un registro: quién lo reportó, quién lo resolvió, qué hizo y por qué falló. Ese registro es lo que evita que vuelva.",
+    "stripLink": "Mira cómo funciona"
+  },
+  "how": {
+    "heading": "Simple en el piso. Claro en la oficina.",
+    "lead": "Tres pasos, y cada persona solo hace uno.",
+    "steps": [
+      {
+        "label": "HAZLO FÁCIL",
+        "title": "Repórtalo",
+        "who": "Operador · unos 10 segundos con la sesión iniciada",
+        "text": "Toca la línea, elige el problema y envía. Botones grandes, desde un teléfono, tableta o PC junto a la línea."
+      },
+      {
+        "label": "HAZLO INTUITIVO",
+        "title": "Resuélvelo",
+        "who": "Técnico · un minuto o dos",
+        "text": "Mira cómo se resolvió este problema antes y luego anota qué hiciste y por qué falló. El próximo técnico del siguiente turno tiene esa respuesta sin preguntarle a nadie."
+      },
+      {
+        "label": "HAZ QUE PASE",
+        "title": "Resuélvelo de raíz",
+        "who": "Gerente · unos minutos a la semana",
+        "text": "Mira qué problemas vuelven una y otra vez, en qué línea y en qué turno. Pon la siguiente hora de mantenimiento donde más rinde."
+      }
+    ],
+    "also": "Y cuando lo necesites: mantenimiento preventivo, cambios, retenciones de calidad, reportes de turno, avisos en Teams, Slack o Telegram, y {{ai}}, un asistente de IA. Activa o apaga cada uno.",
+    "next": "Ahora míralo en una planta funcionando"
+  },
+  "screens": {
+    "heading": "Así se ve.",
+    "lead": "Cuatro pantallas de la propia app, cada una con la persona que la usa.",
+    "shots": {
+      "report": {
+        "title": "Un operador reporta un problema desde un teléfono",
+        "text": "Los problemas más reportados en su línea salen primero, como botones grandes. Cualquier otro se busca justo debajo.",
+        "alt": "El formulario de reporte en un teléfono: los problemas más reportados en la línea como botones grandes, con un buscador debajo."
+      },
+      "fix": {
+        "title": "Un técnico ve qué se probó antes",
+        "text": "La llamada abierta dice cuántas veces se vio este problema en la línea, la causa de la mayoría y si la solución aguantó. Con un toque, todos saben quién se encarga.",
+        "alt": "Una llamada abierta con un recuadro «Visto antes»: cuántas veces se vio el problema en la línea, la causa de la mayoría y si las soluciones que se probaron antes funcionaron. Debajo están lo que hay abierto contra el problema, las notas de trabajo y los botones de la llamada, como Más y Resolver."
+      },
+      "numbers": {
+        "title": "Quien dirige la planta revisa sus números",
+        "text": "Problemas al día, tiempo de respuesta, tiempo de arreglo y arreglos que aguantaron, cada uno junto al periodo anterior. Una planta puede poner una meta para cada uno.",
+        "alt": "Los números de la planta: un recuadro por cada número, como problemas reportados al día, mediana del tiempo de respuesta y mediana del tiempo de arreglo. Donde la planta puso metas, cada recuadro dice si está en meta o fuera de meta."
+      },
+      "causes": {
+        "title": "Quien dirige la planta ve de dónde vienen los problemas",
+        "text": "Problemas por causa raíz, la mayor primero, y por línea. Un clic en una barra muestra los problemas y las soluciones que hay detrás.",
+        "alt": "Dos gráficas: problemas por causa raíz como diagrama de Pareto, la causa mayor primero, y problemas por línea, con la palabra que la planta usa para una línea."
+      }
+    }
+  },
+  "tour": {
+    "heading": "Recorre una planta funcionando en dos minutos.",
+    "start": "Empezar el recorrido como gerente de planta",
+    "others": "O entra como:",
+    "note": "Datos de demostración, nada que instalar. Otros visitantes comparten esta planta y se reinicia cada noche."
+  },
+  "cost": {
+    "heading": "Gratis. Esto es lo que de verdad se necesita.",
+    "lead": "Sin licencias ni pago por usuario. Pero ningún software arregla una planta por sí solo, así que aquí va la lista honesta.",
+    "cards": [
+      {
+        "title": "Una computadora para correrlo",
+        "text": "Una PC que no se use, un servidor de la empresa o una máquina virtual pequeña en la nube. Con dos núcleos y 2 GB de memoria basta para empezar en Linux; en Windows y macOS hacen falta 8 GB, por Docker Desktop."
+      },
+      {
+        "title": "Una pantalla cerca de cada línea",
+        "text": "Un teléfono, tableta o PC al alcance de los operadores. Muchas plantas ya tienen uno junto a la línea."
+      },
+      {
+        "title": "Una tarde para configurarlo",
+        "text": "Alguien que se maneje con Docker lo instala y luego agrega tus líneas, problemas y personas."
+      },
+      {
+        "title": "Un mes de seguimiento",
+        "text": "Un supervisor lo revisa cada turno hasta que reportar sea costumbre. Ese es el costo real, y es lo que hace que los datos valgan la pena."
+      }
+    ],
+    "checks": [
+      "Sin pago por usuario",
+      "Tus datos se quedan en tu propia base de datos",
+      "No hace falta PLC ni sensores para empezar",
+      "Código abierto bajo AGPL-3.0"
+    ],
+    "install": "Leer la guía de instalación",
+    "helpBefore": "¿Te atoraste? Escribe a",
+    "helpAfter": ". Te contesta una persona de verdad."
+  },
+  "faqs": [
+    {
+      "q": "¿De verdad es gratis?",
+      "a": "Sí. Es de código abierto bajo AGPL-3.0. Úsalo, cámbialo y córrelo en tu propio servidor, para todas las personas que quieras."
+    },
+    {
+      "q": "¿Qué necesito para correrlo?",
+      "a": "Una computadora con Docker: una PC que no se use en la planta, un servidor de la empresa (Linux, o una máquina virtual Linux en Windows Server) o una máquina virtual pequeña en la nube. La base de datos viene incluida. Con dos núcleos y 2 GB de memoria basta para empezar en Linux; en Windows y macOS hacen falta 8 GB, por Docker Desktop."
+    },
+    {
+      "q": "¿Necesita un PLC o sensores?",
+      "a": "No. La gente reporta y resuelve problemas desde un teléfono, tableta o PC."
+    },
+    {
+      "q": "¿Mide el tiempo muerto y el OEE?",
+      "a": "Todavía no. Está previsto el OEE automático con un contador simple en cada máquina."
+    },
+    {
+      "q": "¿A dónde van mis datos?",
+      "a": "A ningún lado, salvo que actives un extra. Se queda en la base de datos de tu servidor. Cada extra envía solo lo que necesita, y solo cuando agregas su configuración: el asistente de IA envía preguntas y datos de la planta al proveedor de IA que elijas; si un administrador activa el conector para Claude, lo que Claude lee a través de él va a Anthropic bajo tu propia cuenta de Claude; las reglas de a quién se avisa envían lo que nombran (un problema nuevo con quién lo reportó, una acción atrasada, una retención todavía abierta) a Teams, Slack, Telegram o tu webhook; si un administrador activa los tokens de solo lectura, la hoja de cálculo o la herramienta que apuntes a ellos lee los números de la planta; las fotos van a Cloudinary o S3 si los configuras; el correo sale por tu servidor de correo. Leer documentos escaneados descarga un archivo de idioma la primera vez, y los videos de capacitación se cargan desde YouTube o Vimeo."
+    },
+    {
+      "q": "¿Funciona con Microsoft Teams?",
+      "a": "Sí. Las reglas de la planta de a quién se avisa pueden publicar en un canal de Teams, en Slack o Telegram, o en cualquier sistema que reciba un webhook, como Power Automate, n8n o Node-RED: un problema nuevo, una acción atrasada, una retención todavía abierta, y más."
+    },
+    {
+      "q": "¿Para quién es?",
+      "a": "Pensada para plantas de unas 20 a 200 personas, donde no hay un equipo para manejar un sistema empresarial. Nada limita a una planta más pequeña o más grande: no hay tope de personas ni de líneas. Una instalación maneja una planta."
+    },
+    {
+      "q": "¿Puedo explorar la demostración sin miedo?",
+      "a": "Sí. Reporta problemas, resuélvelos, haz un cambio. Otros visitantes comparten la misma planta, su configuración es de solo lectura y cada noche empieza de nuevo."
+    },
+    {
+      "q": "¿Cómo consigo ayuda?",
+      "a": "Abre un issue en GitHub o escribe a {{email}}."
+    },
+    {
+      "q": "Ya tenemos un pizarrón, una hoja de cálculo o un CMMS. ¿Por qué esto?",
+      "a": "El pizarrón se borra en el cambio de turno; {{aPP_NAME}} guarda cada problema y cómo se arregló, para que la siguiente persona lo encuentre. La mayoría de los registros y sistemas de órdenes de trabajo anotan el trabajo, pero no por qué falló; aquí cada arreglo tiene una causa raíz, y Análisis de problemas las suma. No es un CMMS completo: no tiene inventario de repuestos (las solicitudes de compra son un extra opcional), así que puede convivir con uno."
+    },
+    {
+      "q": "¿Está en español?",
+      "a": "Sí, en beta. La aplicación está traducida, y falta que una persona hispanohablante que conozca el piso de planta revise la redacción. Cada persona elige su idioma, así que dos operadores de la misma línea pueden usar idiomas distintos. Las notas se quedan en el idioma en que se escribieron. Agregar otro idioma es traducir una carpeta de archivos de texto."
+    },
+    {
+      "q": "¿Está validada para una planta regulada?",
+      "a": "No. No es un sistema de gestión de calidad y no se ha validado frente a 21 CFR Parte 11, ISO 13485, IATF 16949 ni ninguna otra norma. Guarda registros que a esas plantas les piden: quién hizo qué y cuándo, una firma en las acciones que la planta elige y un historial que se conserva salvo que la propia planta fije cuánto tiempo guardarlo. Una planta que necesita software validado debe validarla para su propio uso y guardar sus registros oficiales en su sistema validado."
+    },
+    {
+      "q": "¿Qué significa la licencia AGPL para mi planta?",
+      "a": "Usarla tal como es, dentro de tu planta, no te pide nada más que dejar los avisos de la licencia. Los registros de tu planta son tuyos, y configurarla en la app no es cambiarla. Si cambias el código, las personas que usan tu copia cambiada, incluido tu propio personal, deben poder obtener su código fuente. Esto es un resumen, no un consejo legal: la licencia está en el repositorio."
+    },
+    {
+      "q": "¿Cómo se mantiene segura?",
+      "a": "Las contraseñas y los PIN se guardan solo como hashes, una cuenta se bloquea tras varios intentos fallidos, se puede exigir la verificación en dos pasos por rol, y los tokens se guardan como hashes y se pueden revocar. El archivo SECURITY.md del repositorio dice cómo se hace cada cosa, qué se registra y por cuánto tiempo, sus límites conocidos y qué hacer si crees que alguien entró en tu instalación. La construye una sola persona, y no se ha hecho ninguna auditoría de seguridad externa."
+    },
+    {
+      "q": "¿Cómo se entera un técnico de una llamada?",
+      "a": "En el tablero, que se actualiza solo, y en una pantalla de pared que puede sonar cuando una llamada es urgente. Las reglas de tu planta también pueden enviarla a sus avisos en la aplicación, por correo o a tu canal de Teams, Slack o Telegram, que es lo que hace sonar un teléfono: no hay una aplicación para el teléfono y esta no envía notificaciones push propias."
+    },
+    {
+      "q": "¿Vigila a mi gente?",
+      "a": "Los reportes, los arreglos y las notas llevan el nombre de quien los hizo, para que el siguiente turno sepa a quién preguntar. Una página llamada \"Quién sabe resolver qué\" nombra a quienes han arreglado cada problema, para mostrar dónde la planta depende de una sola persona; solo la ven las personas a las que les des ese permiso. Las estadísticas y clasificaciones personales, y los puntos de asistencia, existen y están apagados salvo que tu planta los active. Dile a tu gente qué está activo antes de empezar."
+    }
+  ],
+  "faqHeading": "Preguntas",
+  "final": {
+    "heading": "Compruébalo tú mismo en dos minutos.",
+    "lead": "Mira cuatro cosas escondidas en los datos de una planta en marcha y luego resuelve un problema tú mismo como técnico.",
+    "tour": "Hacer el recorrido",
+    "install": "Instalarlo tú mismo"
+  },
+  "plants": {
+    "cookie": {
+      "hero": {
+        "label": "Tres pasos en {{aPP_NAME}}. Un operador reporta una rotura de película con tres toques. El técnico ve que pasó 15 veces en la Línea 3: se cambió el rollo 14 veces, hasta que el historial mostró que la mesa de empalme estaba desalineada 3 mm. La gerente de planta ve que las guías de alimentación desgastadas están detrás de casi el 40 por ciento de todos los problemas.",
+        "report": {
+          "person": "Jo, operador, Línea 3",
+          "tiles": [
+            "Rotura de película",
+            "Atasco de producto",
+            "Falla de alimentación en la envolvedora",
+            "Paquete con bajo peso"
+          ]
+        },
+        "fix": {
+          "person": "Luis, técnico",
+          "finding": "Rotura de película en la Línea 3: pasó 15 veces. Se cambió el rollo 14 veces y siguió rompiéndose.",
+          "usual": "Última solución, según el historial: la mesa de empalme estaba desalineada 3 mm. No se ha roto desde entonces."
+        },
+        "forGood": {
+          "person": "Maria, gerente de planta",
+          "bars": [
+            {
+              "label": "Guía de alimentación desgastada",
+              "value": "casi 40%"
+            },
+            {
+              "label": "Sensor sucio o desalineado"
+            },
+            {
+              "label": "Masa fuera de especificación"
+            }
+          ],
+          "caption": "Las guías de alimentación desgastadas están detrás de casi el 40% de todos los problemas. Esa es la siguiente mejora."
+        }
+      },
+      "lead": "StaySolved Cookie Co. tiene 3 líneas, 3 turnos, 19 personas y 13 semanas de historial. El recorrido se detiene en cuatro cosas escondidas en sus datos.",
+      "tourStops": [
+        {
+          "label": "De dónde vienen los problemas",
+          "finding": "Casi el 40% de todos los problemas vienen de guías de alimentación desgastadas.",
+          "title": "Una causa detrás de casi el 40% de los problemas",
+          "body": "{count} de {total} problemas en 13 semanas vienen de guías de alimentación desgastadas. La lista de problemas dice atasco de producto. La causa raíz dice por qué.",
+          "next": "Siguiente: el turno de noche",
+          "bodyWaiting": "Casi el 40% de los problemas en 13 semanas vienen de guías de alimentación desgastadas. La lista de problemas dice atasco de producto. La causa raíz dice por qué."
+        },
+        {
+          "label": "Tiempo de reparación por turno",
+          "finding": "El turno de noche tarda el doble en arreglar las cosas.",
+          "title": "El turno de noche tarda el doble",
+          "body": "La mediana del tiempo de reparación es de unos 65 minutos en el tercer turno y de unos 30 en los otros dos. La siguiente parada muestra por qué.",
+          "next": "Siguiente: la razón"
+        },
+        {
+          "label": "Historial de la Línea 3",
+          "finding": "Las notas del técnico dicen por qué: el almacén de refacciones está cerrado de noche.",
+          "title": "La razón está en la nota de un técnico",
+          "body": "Escrita en la Línea 3 a las {time}. Una solución probable: una llave para el turno de noche.",
+          "quote": "Waiting for parts: the parts crib is locked at night, called the on-call supervisor for the key.",
+          "quoteBy": "Ray Nolan, técnico, tercer turno",
+          "opens": "Esta parada abre el historial de la Línea 3",
+          "next": "Siguiente: los cambios",
+          "bodyNight": "Escrita de noche en la Línea 3. Una solución probable: una llave para el turno de noche."
+        },
+        {
+          "label": "Cambios",
+          "finding": "El cambio por alérgenos se redujo a la mitad, de unos 110 a unos 55 minutos.",
+          "title": "Un cambio reducido a la mitad",
+          "body": "El cambio por alérgenos en la Línea 3 (la línea Molde crema de cacahuate → Molde chispas 3) pasó de unos 110 a unos 55 minutos después de un proyecto SMED. Cada cambio se cronometra, así que la baja se ve a simple vista.",
+          "opens": "Esta parada abre Cambios",
+          "next": "Ahora resuelve uno como Luis"
+        }
+      ],
+      "roles": {
+        "operator": {
+          "short": "Operador",
+          "text": "Opera una línea. Reporta problemas y ve cómo los atienden."
+        },
+        "technician": {
+          "short": "Técnico",
+          "text": "Arregla las líneas: atiende problemas, anota la solución y la causa raíz, hace el mantenimiento."
+        },
+        "supervisor": {
+          "short": "Supervisor de turno",
+          "text": "Dirige un turno: el reporte de turno, los cambios y los problemas abiertos."
+        },
+        "quality_tech": {
+          "short": "Técnico de calidad",
+          "text": "Lleva las retenciones de calidad, como el rechazo del detector de metales en la Línea 1."
+        },
+        "plant_manager": {
+          "short": "Gerente de planta",
+          "text": "Ve toda la planta: análisis, cambios y mantenimiento."
+        },
+        "admin": {
+          "short": "Administrador",
+          "text": "Configura la planta: líneas, personas, palabras y módulos."
+        }
+      }
+    },
+    "medical": {
+      "hero": {
+        "label": "Tres pasos en {{aPP_NAME}}. Una ensambladora reporta un atasco en la fixtura con tres toques. El técnico ve que pasó unas 30 veces en la Celda de catéteres 3 y que la mayoría fue una fixtura desgastada. La gerente de planta ve que los pegados débiles se duplicaron con creces mientras se saltaba la revisión de la lámpara UV.",
+        "report": {
+          "person": "Rosa, ensambladora, Celda de catéteres 3",
+          "tiles": [
+            "Atasco en la fixtura",
+            "Pegado débil (falla la prueba de tensión)",
+            "Falla en la prueba de fugas",
+            "Error de impresión en la etiqueta"
+          ]
+        },
+        "fix": {
+          "person": "Diego, técnico",
+          "finding": "Atasco en la fixtura en la Celda de catéteres 3: pasó unas 30 veces. La mayoría fue una fixtura desgastada.",
+          "usual": "Reparar la fixtura: la mayoría de las veces volvió en menos de una semana. Cuando el ajuste no seguía la hoja de proceso, corregirlo sí aguantó."
+        },
+        "forGood": {
+          "person": "Helen, gerente de planta",
+          "bars": [
+            {
+              "label": "Revisión de la lámpara UV omitida",
+              "value": "unos 9 por semana"
+            },
+            {
+              "label": "Revisión de la lámpara UV hecha"
+            }
+          ],
+          "caption": "Los pegados débiles en la Celda IV 2 se duplicaron con creces mientras se saltaba la revisión de la lámpara UV."
+        }
+      },
+      "lead": "StaySolved Medical tiene 3 celdas, 3 turnos, 16 personas y 13 semanas de historial. El recorrido se detiene en cuatro cosas escondidas en sus datos. Datos de demostración. La aplicación no es un QMS y no está validada (mira las preguntas más abajo).",
+      "tourStops": [
+        {
+          "label": "De dónde vienen los problemas",
+          "finding": "Los pegados débiles en la Celda IV 2 se duplicaron con creces mientras se saltaba la revisión de la lámpara UV.",
+          "title": "Los pegados débiles se duplicaron al saltar una revisión",
+          "body": "En la estación de pegado UV de la Celda IV 2, los pegados débiles fueron unos 9 por semana mientras se saltaba la revisión de la lámpara UV, contra unos 4 el resto del tiempo. Cuando se midieron y cambiaron las lámparas, volvieron a bajar, y calidad retuvo y probó a tracción cada lote hecho mientras tanto.",
+          "next": "Siguiente: un problema que se repite"
+        },
+        {
+          "label": "Un problema que se repite",
+          "finding": "Durante semanas se culpó a las piezas por las fallas en la prueba de fugas. La causa era un O-ring aplastado.",
+          "title": "Semanas con la solución equivocada",
+          "body": "Las fallas en la prueba de fugas de la Celda IV 2 se atribuían a los lotes de conectores: cuarentena, nueva prueba, y otra vez a los pocos días. Hasta que un técnico escribió esto:",
+          "quote": "Good parts fail too, and only on nest 2. The O-ring on nest 2 of the leak test fixture is flattened.",
+          "opens": "Esta parada abre el historial de la Celda IV 2",
+          "next": "Siguiente: después de los cambios"
+        },
+        {
+          "label": "Después de los cambios",
+          "finding": "La mayoría de los problemas de medida del tubo en la Extrusión 1 llegan en la hora siguiente a un cambio de dado.",
+          "title": "Problemas justo después de cambiar el dado",
+          "body": "La mayoría de los problemas de medida del tubo en la Extrusión 1 llegan en la hora siguiente a un cambio de dado, mientras el dado nuevo alcanza la temperatura. El historial de la línea muestra cada cambio de dado y lo que vino después.",
+          "opens": "Esta parada abre el historial de la Extrusión 1",
+          "next": "Siguiente: una retención de calidad"
+        },
+        {
+          "label": "Retenciones de calidad",
+          "finding": "Un sellador desajustado dejó 2,400 catéteres retenidos, que se retrabajaron antes de esterilizarlos.",
+          "title": "Una retención, de principio a fin",
+          "body": "Un termopar desajustado del sellador dejó 2,400 catéteres retenidos. El historial muestra el reporte, la causa raíz y la solución; el lote se retrabajó antes de la esterilización.",
+          "opens": "Esta parada abre el historial de la Celda de catéteres 3",
+          "next": "Ahora resuelve uno como Diego"
+        }
+      ],
+      "roles": {
+        "operator": {
+          "short": "Ensamblador",
+          "text": "Arma producto en una celda. Reporta problemas y ve cómo los atienden."
+        },
+        "technician": {
+          "short": "Técnico",
+          "text": "Mantiene las celdas funcionando: atiende problemas, anota la solución y la causa raíz, hace el mantenimiento."
+        },
+        "supervisor": {
+          "short": "Supervisor de producción",
+          "text": "Dirige un turno: el reporte de turno, los cambios y los problemas abiertos."
+        },
+        "quality_tech": {
+          "short": "Ingeniero de calidad",
+          "text": "Lleva las retenciones, como la falla de resistencia del sello en la Celda de catéteres 3."
+        },
+        "plant_manager": {
+          "short": "Gerente de planta",
+          "text": "Ve toda la planta: análisis, cambios y mantenimiento."
+        },
+        "admin": {
+          "short": "Administrador",
+          "text": "Configura la planta: celdas, personas, palabras y módulos."
+        }
+      }
+    },
+    "automotive": {
+      "hero": {
+        "label": "Tres pasos en {{aPP_NAME}}. Un operador reporta una soldadura defectuosa con tres toques. El técnico ve que pasó unas 70 veces en la Celda de soldadura 4 y que la mayoría fueron puntas de soldadura gastadas. El gerente de planta ve que los sensores sucios o desalineados están detrás de casi una cuarta parte de todos los problemas.",
+        "report": {
+          "person": "Jose, operador, Celda de soldadura 4",
+          "tiles": [
+            "Soldadura defectuosa",
+            "Falla del robot",
+            "Falla del clamp de la fixtura",
+            "Atasco en el alimentador de tuercas"
+          ]
+        },
+        "fix": {
+          "person": "Pete, técnico",
+          "finding": "Soldadura defectuosa en la Celda de soldadura 4: pasó unas 70 veces. La mayoría fueron puntas de soldadura gastadas.",
+          "usual": "Cada vez se rectificaron las puntas y se cambiaron los capuchones, y casi siempre volvió en menos de una semana."
+        },
+        "forGood": {
+          "person": "Frank, gerente de planta",
+          "bars": [
+            {
+              "label": "Sensor sucio o desalineado",
+              "value": "23%"
+            },
+            {
+              "label": "Alimentador fuera de la hoja de ajuste"
+            },
+            {
+              "label": "Punzón desgastado"
+            }
+          ],
+          "caption": "Los sensores sucios o desalineados están detrás de casi una cuarta parte de todos los problemas. Esa es la siguiente mejora."
+        }
+      },
+      "lead": "StaySolved Auto Parts tiene 3 prensas, una celda de soldadura, 3 turnos, 18 personas y 13 semanas de historial. El recorrido se detiene en cuatro cosas escondidas en sus datos.",
+      "tourStops": [
+        {
+          "label": "Cambios",
+          "finding": "Los cambios de dado en la Prensa 1 pasaron de unos 110 a 40 minutos.",
+          "title": "Cambios de dado casi dos tercios más cortos",
+          "body": "Los cambios de dado en la Prensa 1 tomaban unos 110 minutos hasta que llegaron los carros para dados y las prensas de sujeción rápida; ahora toman unos 40. Cada cambio de dado se cronometra, así que la baja se ve a simple vista.",
+          "opens": "Esta parada abre Cambios",
+          "next": "Siguiente: un problema que se repite"
+        },
+        {
+          "label": "Un problema que se repite",
+          "finding": "Durante semanas se culpó al acero por las piezas rajadas. La causa era una boquilla de lubricación tapada.",
+          "title": "Semanas con la solución equivocada",
+          "body": "Las piezas rajadas en la Prensa 3 se atribuían al acero: se cambió el rollo una y otra vez. Hasta que un técnico escribió esto:",
+          "quote": "The splits are always on the same corner, whatever the coil. The lube nozzle over that corner is clogged with dried lube.",
+          "opens": "Esta parada abre el historial de la Prensa 3",
+          "next": "Siguiente: de dónde vienen los problemas"
+        },
+        {
+          "label": "De dónde vienen los problemas",
+          "finding": "Las soldaduras defectuosas en la Celda de soldadura 4 se triplicaron con creces mientras se saltaba el mantenimiento del rectificador de puntas.",
+          "title": "Soldaduras defectuosas al saltar un mantenimiento",
+          "body": "Las soldaduras defectuosas en el primer robot de la Celda de soldadura 4 se triplicaron con creces en las semanas en que no se cambió la cuchilla del rectificador de puntas, y bajaron cuando se volvió a hacer.",
+          "next": "Siguiente: una retención de calidad"
+        },
+        {
+          "label": "Retenciones de calidad",
+          "finding": "Una tuerca soldada faltante dejó 640 marcos de asiento retenidos para selección.",
+          "title": "Una retención, de principio a fin",
+          "body": "Una tuerca soldada faltante pasó por una revisión de visión configurada para avisar en lugar de detener. Se retuvieron y seleccionaron 640 marcos de asiento; el historial muestra el reporte, la causa raíz y la solución.",
+          "opens": "Esta parada abre el historial de la Celda de soldadura 4",
+          "next": "Ahora resuelve uno como Pete"
+        }
+      ],
+      "roles": {
+        "operator": {
+          "short": "Operador",
+          "text": "Opera una prensa o la celda de soldadura. Reporta problemas y ve cómo los atienden."
+        },
+        "technician": {
+          "short": "Técnico",
+          "text": "Mantiene las prensas y los robots funcionando: anota cada solución y su causa raíz, hace el mantenimiento."
+        },
+        "supervisor": {
+          "short": "Supervisor de turno",
+          "text": "Dirige un turno: el reporte de turno, los cambios de dado y los problemas abiertos."
+        },
+        "quality_tech": {
+          "short": "Inspector de calidad",
+          "text": "Lleva las retenciones y selecciones, como la tuerca soldada faltante en la Celda de soldadura 4."
+        },
+        "plant_manager": {
+          "short": "Gerente de planta",
+          "text": "Ve toda la planta: análisis, tiempos de cambio de dado y mantenimiento."
+        },
+        "admin": {
+          "short": "Administrador",
+          "text": "Configura la planta: máquinas, herramental, personas y módulos."
+        }
+      }
+    }
+  },
+  "landingPage": {
+    "demoPlants": "Plantas de demostración",
+    "stop": "PARADA {{value}}",
+    "screensFrom": "Pantallas de la planta de demostración, {{plant}}, con sus datos de demostración. Las capturas están en inglés; la app también está en español (beta)."
+  },
+  "installPage": {
+    "runOnYourOwnServer": "Corre {{aPP_NAME}} en tu propio servidor",
+    "oneDockerCommandStartsThe": "Un comando de Docker inicia la aplicación y su base de datos. Usa una PC libre en la planta, un servidor de la empresa o una VM pequeña en la nube. Tus datos se quedan en esa máquina, salvo que actives un extra como el asistente de IA, las alertas o el almacenamiento de fotos en la nube, que envían lo que necesitan al servicio que elegiste.",
+    "whatYouNeed": "Lo que necesitas",
+    "linuxWindowsOrMacosWith": "Linux, Windows o macOS, con Docker Compose 2.24 o más reciente y git.",
+    "aComputerWithDocker": "Una computadora con Docker.",
+    "and10GbOfDisk": "y 10 GB de disco para empezar en Linux. En Windows y macOS, Docker Desktop necesita 8 GB de memoria.",
+    "n2CpuCores2Gb": "2 núcleos, 2 GB de memoria",
+    "noOtherServicesNeeded": "y luego una tarde para configurar tu planta. No hace falta ningún otro servicio.",
+    "about10Minutes": "Unos 10 minutos hasta que arranca,",
+    "installInFourSteps": "Instálalo en cuatro pasos",
+    "getTheCode": "Descarga el código",
+    "downloadTheCode": "Descargar el código",
+    "cloneCommands": "git clone {{githubUrl}} staysolved\ncd staysolved\ngit checkout v0.1.0    # la versión más reciente",
+    "setYourSecret": "Pon tu clave secreta",
+    "copyTheSettingsFileThen": "Copia el archivo de configuración y luego pon",
+    "inItToALong": "en una cadena larga y al azar. Lo demás es opcional.",
+    "jwtSecret": "JWT_SECRET",
+    "createTheSettingsFile": "Crear el archivo de configuración",
+    "cpServerEnvExampleServer": "cp server/.env.example server/.env\nopenssl rand -hex 32    # pega el resultado después de JWT_SECRET=",
+    "startIt": "Arráncalo",
+    "dockerComposeUpD": "docker compose up -d",
+    "startTheAppAndIts": "Arrancar la app y su base de datos",
+    "orTheServerSAddress": ", o la dirección del servidor en el puerto 5000 desde otra computadora.",
+    "httpLocalhost5000": "http://localhost:5000",
+    "createTheFirstAdministrator": "Crea el primer administrador",
+    "theSignInPageAsks": "La página de acceso pide el primer administrador y un código de configuración, para que nadie más llegue antes. Este comando muestra el código:",
+    "lookAroundTheDemoPlant": "Primero recorre la planta de demostración",
+    "loadTheDemoPlant": "Carga StaySolved Cookie Co., con 13 semanas de historial, en su propia base de datos y arranca la app con ella. La base de datos de tu planta no se toca.",
+    "loadAndOpenTheDemo": "Cargar y abrir la planta de demostración",
+    "dockerComposeRunRmApp": "docker compose run --rm app npm run seed\nMONGO_DB_NAME=staysolved-cookie docker compose up -d",
+    "run": "Corre",
+    "againToGoBackTo": "otra vez para volver a tu planta. Para la planta médica o la automotriz, agrega",
+    "or": "(o",
+    "toTheFirstCommandAnd": ") al primer comando y abre",
+    "packMedical": "-- --pack medical",
+    "automotive": "automotive",
+    "medicalDatabase": "staysolved-medical",
+    "automotiveDatabase": "staysolved-automotive",
+    "reachItFromAnywhere": "Ábrelo desde cualquier lugar",
+    "onThePlantNetworkPeople": "En la red de la planta, la gente abre",
+    "toUseItOverThe": ". Para usarlo por internet, ponle HTTPS adelante. Con Caddy, que consigue el certificado por ti, esta es toda su configuración; el README tiene los otros tres pasos, como cerrar el puerto 5000:",
+    "httpServerAddress5000": "http://server-address:5000",
+    "caddyfile": "Caddyfile",
+    "caddyfileExample": "staysolved.example.com {\n  reverse_proxy localhost:5000\n}",
+    "keepItSafeAndUp": "Mantenlo seguro y al día",
+    "useHttpsForAnythingOutside": "Usa HTTPS para todo lo que esté fuera de la red de la planta, y un",
+    "updateWith": "Respalda y luego actualiza versión por versión (por ejemplo, a la v0.2.0 cuando exista) con",
+    "and": "y",
+    "gitPull": "git fetch --tags; git checkout v0.2.0",
+    "onWindows": "En Windows",
+    "onAWindows10Or": "En una PC con Windows 10 u 11, instala Docker Desktop y Git para Windows y sigue los mismos pasos en PowerShell; la sección \"On Windows\" del README explica las diferencias y lo que pide Docker Desktop: 8 GB de memoria y, con más de 250 empleados o de 10 millones de dólares de ingresos al año, una suscripción de pago. Nosotros todavía no la hemos corrido en Windows. En Windows Server, crea una máquina virtual pequeña con Ubuntu en Hyper-V, instala ahí Docker Engine (gratis) y sigue los pasos dentro de ella. La base de datos necesita un procesador con AVX: los Intel Core y los AMD lo tienen desde alrededor de 2011; muchos Celeron, Pentium y Atom no. El README explica cómo comprobarlo.",
+    "optionalExtras": "Extras opcionales",
+    "eachOneSwitchesOnWhen": "Cada uno se activa cuando agregas su configuración a",
+    "merlinTheAiAssistantAn": ": {{ai}}, el asistente de IA (una clave de OpenAI, Anthropic o Google); avisos en Microsoft Teams, Slack, Telegram o cualquier webhook; correo; y fotos en almacenamiento compatible con S3 o en Cloudinary. Sin ellos, las fotos se guardan en el servidor.",
+    "serverEnv": "server/.env",
+    "theReadmeInTheRepository": "El README del repositorio tiene las opciones, MongoDB Atlas y cómo correrlo sin Docker.",
+    "readTheFullGuideOn": "Leer la guía completa en GitHub",
+    "tryTheLiveDemoFirst": "Probar primero la demostración",
+    "firstStart": "El primer comando descarga la app publicada. Si todavía no hay una versión publicada para la tuya, el segundo la construye en esta computadora, lo que tarda varios minutos. Si Docker dice que el puerto 5000 está en uso (en una Mac lo usa el receptor AirPlay), el README explica cómo elegir otro. Cuando docker compose ps muestre la app como healthy, abre",
+    "backUpWith": "Respalda la base de datos con los dos comandos de abajo y guarda la copia en otro lugar junto con una copia de server/.env (las claves guardadas en la aplicación necesitan su secreto). El README tiene lo mismo para las fotos, un script que lo hace cada noche, y cómo restaurar.",
+    "pullAndStart": "docker compose pull app\ndocker compose up -d",
+    "dockerComposeLogsApp": "docker compose logs app",
+    "aShortSetupThen": ". Después, una configuración corta cubre el nombre de la planta, los turnos, las palabras que usa tu planta y tus primeras líneas.",
+    "dockerComposePullApp": "docker compose pull",
+    "backUpTheDatabase": "Respaldar la base de datos",
+    "backupCommands": "docker compose exec mongo mongodump --archive=/tmp/staysolved-db.archive\ndocker compose cp mongo:/tmp/staysolved-db.archive ./staysolved-db.archive",
+    "goBack": "Una actualización puede cambiar cómo se guardan los registros, y solo hacia adelante: para volver atrás, cambia a la versión anterior y restaura el respaldo que hiciste antes de actualizar."
+  },
+  "siteLayout": {
+    "loading": "Cargando...",
+    "github": "GitHub",
+    "home": "Inicio de {{aPP_NAME}}",
+    "main": "Principal",
+    "takeTheTour": "Hacer el recorrido",
+    "tour": "Recorrido",
+    "closeMenu": "Cerrar el menú",
+    "openMenu": "Abrir el menú",
+    "footer": "Pie de página",
+    "theTour": "El recorrido",
+    "installGuide": "Guía de instalación",
+    "agpl30": "AGPL-3.0",
+    "copied": "Copiado",
+    "privacy": "Privacidad en esta demo: para mantenerla en marcha y segura, el servidor registra la dirección y el navegador de cada solicitud y guarda solo sus registros más recientes (30 MB como máximo). Lo que escribes lo ven otros visitantes y se borra cada noche, así que no ingreses datos personales. Preguntas: {{email}}."
+  }
+}

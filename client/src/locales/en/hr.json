@@ -1,0 +1,171 @@
+{
+  "saved": "Saved",
+  "failed": "That did not work",
+  "pick": "Pick one",
+  "save": "Save",
+  "hours": "{{hours}} h",
+  "states": {
+    "asked": "Waiting for an answer",
+    "approved": "Approved",
+    "refused": "Refused",
+    "cancel_asked": "Asked to call it off",
+    "cancelled": "Called off"
+  },
+  "kinds": {
+    "opening": "opening balance",
+    "earned": "earned",
+    "taken": "taken",
+    "returned": "given back",
+    "carried": "carried over",
+    "expired": "expired",
+    "corrected": "corrected"
+  },
+  "mine": {
+    "title": "My leave",
+    "balances": "What I have",
+    "requests": "My time off",
+    "noRequests": "No time off asked for yet",
+    "cancel": "Call it off",
+    "record": "My record",
+    "ledger": "Every change to my balances"
+  },
+  "ask": {
+    "title": "Ask for time off",
+    "type": "Leave type",
+    "hours": "Part of one day: hours (optional)",
+    "from": "From",
+    "to": "To (optional)",
+    "note": "Note (optional)",
+    "costs": "It costs {{hours}} h",
+    "then": "you will have {{hours}} h then",
+    "others": "Off then from your crew or trade: {{names}}",
+    "nobodyOff": "nobody from your crew or trade is off then",
+    "send": "Ask for it",
+    "failed": "That cannot be asked for"
+  },
+  "answer": {
+    "title_one": "{{count}} request waiting for you",
+    "title_other": "{{count}} requests waiting for you",
+    "why": "Why it is refused",
+    "over": "Why it goes over how many may be off (where it does)",
+    "approve": "Approve",
+    "refuse": "Refuse"
+  },
+  "points": {
+    "mine": "My attendance points: {{total}}",
+    "theirs": "Attendance points: {{total}}",
+    "takenBack": "taken back: {{why}}",
+    "dropped": "dropped off",
+    "why": "Why it is taken back",
+    "takeBack": "Take it back"
+  },
+  "people": {
+    "title": "People and leave",
+    "pick": "Person",
+    "group": "Group",
+    "noGroup": "No group",
+    "hired": "Started on",
+    "correct": "Correct a balance",
+    "fixHours": "Hours (more, or fewer with a minus)",
+    "reason": "Reason",
+    "saveCorrection": "Correct it",
+    "record": "Employee record"
+  },
+  "off": {
+    "title": "Who is off",
+    "by": "Group by",
+    "byWhat": {
+      "crew": "Crew",
+      "trades": "Trade",
+      "areas": "Area"
+    },
+    "noGroup": "None",
+    "nobody": "Nobody is off these two weeks",
+    "off": "off",
+    "byMonth": "Absence by month"
+  },
+  "payroll": {
+    "title": "Payroll",
+    "day": "A day in the pay period",
+    "period": "{{from}} to {{to}}",
+    "closed": "Closed: sent",
+    "none": "No hours taken in this period",
+    "download": "Download as a spreadsheet",
+    "close": "Close the period: it is sent",
+    "closedNow": "The period is closed",
+    "yes": "Yes",
+    "columns": {
+      "name": "Person",
+      "badge": "Badge",
+      "payCode": "Pay code",
+      "hours": "Hours",
+      "change": "A change to an earlier period"
+    }
+  },
+  "setup": {
+    "title": "HR set-up",
+    "noLaw": "The app knows no country's leave law. Enter your own rules: nothing here says a rule meets a law.",
+    "year": "The leave year and the pay period",
+    "yearStarts": "The leave year starts",
+    "starts": {
+      "calendar": "With the calendar year",
+      "date": "On a date",
+      "hire": "On each person's start date"
+    },
+    "yearDate": "The date (MM-DD)",
+    "payPeriod": "Pay period",
+    "lengths": {
+      "week": "A week",
+      "two_weeks": "Two weeks",
+      "half_month": "Half a month",
+      "month": "A month"
+    },
+    "payAnchor": "A day a pay period starts on",
+    "rules": "How leave is earned",
+    "ruleSays": "{{type}}, {{group}}: {{hours}} h a year, {{mode}}",
+    "mode": "Earned",
+    "modes": {
+      "year_start": "at the start of the leave year",
+      "each_month": "a share each month"
+    },
+    "hoursPerYear": "Hours a year",
+    "waitDays": "Days to wait after starting",
+    "maxHeld": "Most that can be held (h, optional)",
+    "carryOver": "Hours that carry over (optional: all)",
+    "carryExpires": "Months after which what carried expires (0: never)",
+    "advance": "Hours that may be taken before they are there",
+    "firstYear": "A first part year",
+    "firstYears": {
+      "share": "A share",
+      "full": "All of it",
+      "none": "None"
+    },
+    "addRule": "Add the rule",
+    "earnNow": "Earn now",
+    "openings": "Opening balances",
+    "openingsFile": "From a file",
+    "openingsIntro": "One row a person and leave type. A person and type with an opening balance already is left as it is.",
+    "exampleName": "opening-balances.csv",
+    "columns": {
+      "person": "person",
+      "type": "type",
+      "hours": "hours",
+      "at": "from"
+    },
+    "columnHelp": {
+      "person": "Their email, badge number or name",
+      "type": "The leave type's key, e.g. vacation",
+      "hours": "The balance in hours",
+      "at": "The day it counts from (optional)"
+    },
+    "shutdowns": "Book a shutdown as leave",
+    "book": "Book it",
+    "recordFields": "The fields of an employee record",
+    "area": "Where {{name}} belongs",
+    "areas": {
+      "contact": "contact details",
+      "record": "the HR record"
+    },
+    "officeOnly": "Office only (never shown to the person)"
+  }
+}

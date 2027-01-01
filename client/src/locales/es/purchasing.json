@@ -1,0 +1,87 @@
+{
+  "page": {
+    "title": "Solicitudes de compra",
+    "ask": "Pedir algo",
+    "tabs": {
+      "mine": "Mías",
+      "toApprove": "Por aprobar",
+      "toOrder": "Por pedir",
+      "ordered": "Pedidas",
+      "all": "Todas"
+    },
+    "none": "Nada aquí",
+    "loadFailed": "No se pudieron leer las solicitudes"
+  },
+  "states": {
+    "asked": "Espera aprobación",
+    "approved": "Lista para pedir",
+    "refused": "Rechazada",
+    "ordered": "Pedida",
+    "received": "Llegó",
+    "cancelled": "Cancelada"
+  },
+  "form": {
+    "kind": "¿Qué es?",
+    "items": "Cosas por comprar",
+    "service": "Un servicio",
+    "what": "Qué",
+    "quantity": "Cuántos",
+    "unit": "Unidad",
+    "noUnit": "Sin unidad",
+    "price": "Precio por unidad (opcional)",
+    "partNumber": "Número de parte (opcional)",
+    "addItem": "Agregar otro",
+    "removeItem": "Quitar este artículo",
+    "serviceWhat": "Qué se hace",
+    "servicePrice": "Precio estimado (opcional)",
+    "backBy": "De vuelta para (opcional)",
+    "why": "Por qué se necesita (opcional)",
+    "urgency": "Para cuándo",
+    "pick": "Elige uno",
+    "bought": "Ya se compró para una línea parada: aprobarla después",
+    "send": "Pedirlo",
+    "cancel": "Cancelar",
+    "sent": "Pedido",
+    "failed": "No se pudo enviar",
+    "estimate": "Estimado: {{amount}}"
+  },
+  "card": {
+    "by": "{{name}}, {{when}}",
+    "for": "Para {{thing}}",
+    "estimate": "Estimado {{amount}}",
+    "approvalWhy": {
+      "amount": "Sobre el monto de la planta",
+      "service": "Un servicio",
+      "every": "Toda solicitud se aprueba",
+      "no_estimate": "Sin estimado"
+    },
+    "afterBuying": "Ya se compró; espera aprobación",
+    "approve": "Aprobar",
+    "refuse": "Rechazar",
+    "refuseWhy": "Por qué se rechaza",
+    "refused": "Rechazada: {{why}}",
+    "order": "Pedirla",
+    "vendor": "Proveedor (opcional)",
+    "orderNumber": "Número de pedido (opcional)",
+    "due": "Para cuándo llega (opcional)",
+    "ordered": "Pedida a {{vendor}}",
+    "orderedNoVendor": "Pedida",
+    "dueOn": "llega {{day}}",
+    "receive": "Ya llegó",
+    "where": "Dónde se puso (opcional)",
+    "note": "Nota (opcional)",
+    "arrived": "Llegó: {{where}}",
+    "arrivedNoWhere": "Llegó",
+    "cancel": "Cancelarla",
+    "cancelWhy": "Por qué (opcional)",
+    "save": "Guardar",
+    "close": "Cerrar",
+    "saved": "Guardado",
+    "failed": "No funcionó",
+    "backBy": "de vuelta el {{day}}"
+  },
+  "wait": {
+    "ask": "Pedirlo",
+    "says": "{{number}}: {{state}}"
+  }
+}

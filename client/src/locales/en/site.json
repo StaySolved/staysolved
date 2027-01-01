@@ -1,0 +1,609 @@
+{
+  "links": [
+    {
+      "label": "How it works"
+    },
+    {
+      "label": "The tour"
+    },
+    {
+      "label": "What it takes"
+    },
+    {
+      "label": "Install"
+    }
+  ],
+  "footerLine": "Simplify manufacturing. Make it easy, make it intuitive, make it happen.",
+  "hero": {
+    "eyebrow": "Free and open source · made for small and mid-sized plants",
+    "eyebrowPhone": "Free and open source",
+    "headline": "Same jam. Same line. Third time this week.",
+    "lead": "And nobody wrote down what fixed it last time. {{aPP_NAME}} is a free plant-floor app that remembers, so the next fix takes minutes and you can see which problem to fix for good.",
+    "cta": "Take the 2-minute tour",
+    "install": "or install it on your own server",
+    "checks": [
+      "No sign-up",
+      "Phone, tablet or PC",
+      "Your data stays on your server"
+    ],
+    "phoneNote": "No sign-up · works on this phone",
+    "steps": [
+      {
+        "title": "Report it",
+        "tag": "3 taps"
+      },
+      {
+        "title": "Fix it",
+        "tag": "Seen before"
+      },
+      {
+        "title": "Fix it for good",
+        "tag": "Last 13 weeks"
+      }
+    ],
+    "useFix": "Use this fix",
+    "useFixNote": "Then log what you did and why it broke",
+    "source": "From the demo plant,"
+  },
+  "problems": {
+    "heading": "Sound familiar?",
+    "lead": "If two of these happen at your plant, the next two minutes are worth it.",
+    "cards": [
+      {
+        "text": "A line goes down at 2 a.m. and the one tech who knows that machine is home asleep."
+      },
+      {
+        "text": "The same jam comes back every week, and nobody can say what fixed it last time."
+      },
+      {
+        "text": "Ask what went wrong on Line 2 last week and you get three different answers."
+      },
+      {
+        "text": "PM lives in a spreadsheet, so it slips the moment the plant gets busy."
+      }
+    ],
+    "strip": "{{aPP_NAME}} gives every problem a record: who reported it, who fixed it, what they did and why it broke. That record is what stops it coming back.",
+    "stripLink": "See how it works"
+  },
+  "how": {
+    "heading": "Simple on the floor. Clear in the office.",
+    "lead": "Three steps, and each person only does one of them.",
+    "steps": [
+      {
+        "label": "MAKE IT EASY",
+        "title": "Report it",
+        "who": "Operator · about 10 seconds once signed in",
+        "text": "Tap the line, pick the problem, send. Big buttons, from a phone, tablet or PC by the line."
+      },
+      {
+        "label": "MAKE IT INTUITIVE",
+        "title": "Fix it",
+        "who": "Technician · a minute or two",
+        "text": "See how this problem was fixed before, then log what you did and why it broke. The next tech on the next shift gets that answer without asking anyone."
+      },
+      {
+        "label": "MAKE IT HAPPEN",
+        "title": "Fix it for good",
+        "who": "Manager · a few minutes a week",
+        "text": "See which problems keep coming back, on which line and which shift. Put the next hour of maintenance where it pays off."
+      }
+    ],
+    "also": "Also there when you need it: preventive maintenance, changeovers, quality holds, shift reports, alerts in Teams, Slack or Telegram, and {{ai}}, an AI assistant. Switch each one on or off.",
+    "next": "Now see it in a working plant"
+  },
+  "screens": {
+    "heading": "Here is what it looks like.",
+    "lead": "Four screens from the app itself, each with the person who uses it.",
+    "shots": {
+      "report": {
+        "title": "An operator reports a problem from a phone",
+        "text": "The problems reported most on their line come first, as big buttons. Anything else is a search away.",
+        "alt": "The report form on a phone: the problems most reported on the line as big buttons, with a search box under them."
+      },
+      "fix": {
+        "title": "A technician sees what was tried before",
+        "text": "The open call says how many times this problem was seen on the line, the cause behind most of them and whether the fix held. One tap tells everyone who is on it.",
+        "alt": "An open call with a \"Seen before\" box: how many times the problem was seen on the line, the cause behind most of them and how the fixes tried before held up. Under it are what is open against the problem, the work notes and the call's buttons, such as More and Resolve."
+      },
+      "numbers": {
+        "title": "The plant manager checks the plant's numbers",
+        "text": "Problems a day, time to respond, time to fix and fixes that held, each beside the period before. A plant can set a target for each.",
+        "alt": "The plant's numbers: a tile for each number, such as problems reported a day, median time to respond and median time to fix. Where the plant has set targets, each tile is marked on target or off target."
+      },
+      "causes": {
+        "title": "The plant manager sees where problems come from",
+        "text": "Issues by root cause, the biggest first, and by line. A click on a bar lists the issues and fixes behind it.",
+        "alt": "Two charts: issues by root cause as a Pareto chart, the biggest cause first, and issues by line, under the plant's own word for a line."
+      }
+    }
+  },
+  "tour": {
+    "heading": "Walk around a working plant for two minutes.",
+    "start": "Start the tour as the plant manager",
+    "others": "Or look around as:",
+    "note": "Demo data, nothing to install. Other visitors share this plant, and it resets every night."
+  },
+  "cost": {
+    "heading": "Free to use. Here is what it really takes.",
+    "lead": "No license and no per-user fees. But no software fixes a plant by itself, so here is the honest list.",
+    "cards": [
+      {
+        "title": "A computer to run it",
+        "text": "A spare PC, a company server or a small cloud VM. Two cores and 2 GB of memory are enough to start on Linux; a Windows PC or a Mac needs 8 GB."
+      },
+      {
+        "title": "A screen near each line",
+        "text": "A phone, tablet or PC the operators can reach. Many plants already have one by the line."
+      },
+      {
+        "title": "An afternoon to set up",
+        "text": "Someone comfortable with Docker installs it, then adds your lines, problems and people."
+      },
+      {
+        "title": "A month of follow-through",
+        "text": "A supervisor checks it every shift until reporting is a habit. This is the real cost, and it is what makes the data worth having."
+      }
+    ],
+    "checks": [
+      "No per-user fees",
+      "Your data stays in your own database",
+      "No PLC or sensors needed to start",
+      "Open source under AGPL-3.0"
+    ],
+    "install": "Read the install guide",
+    "helpBefore": "Stuck on any of it? Email",
+    "helpAfter": ". A real person answers."
+  },
+  "faqs": [
+    {
+      "q": "Is it really free?",
+      "a": "Yes. It is open source under AGPL-3.0. Use it, change it and run it on your own server, for as many people as you like."
+    },
+    {
+      "q": "What do I need to run it?",
+      "a": "A computer with Docker: a spare PC at the plant, a company server (Linux, or a Linux VM on Windows Server) or a small cloud VM. The database comes with it. Two CPU cores and 2 GB of memory are enough to start on Linux; on Windows and macOS, Docker Desktop needs a computer with 8 GB."
+    },
+    {
+      "q": "Does it need a PLC or sensors?",
+      "a": "No. People report and fix problems from a phone, tablet or PC."
+    },
+    {
+      "q": "Does it measure downtime and OEE?",
+      "a": "Not yet. Automatic OEE from a simple counter on each machine is planned."
+    },
+    {
+      "q": "Where does my data go?",
+      "a": "Nowhere, unless you switch on an extra. It stays in the database on your server. Each extra sends only what it needs, and only once you add its settings: the AI assistant sends questions and plant data to the AI provider you pick; if an administrator switches on the connector for Claude, what Claude reads through it goes to Anthropic under your own Claude account; the rules for who is told send what they name (a new problem with who reported it, a late action, a hold still open) to Teams, Slack, Telegram or your webhook; if an administrator switches on read-only tokens, the spreadsheet or tool you point at them fetches the plant's numbers; photos go to Cloudinary or S3 if you set them up; email goes through your mail server. Reading scanned documents downloads a language file the first time, and training videos load from YouTube or Vimeo."
+    },
+    {
+      "q": "Does it work with Microsoft Teams?",
+      "a": "Yes. The plant's rules for who is told can post to a Teams channel, to Slack or Telegram, or to any system that takes a webhook, such as Power Automate, n8n or Node-RED: a new problem, a late action, a hold still open, and more."
+    },
+    {
+      "q": "Who is it for?",
+      "a": "Made with plants of about 20 to 200 people in mind, where there's no team to run an enterprise system. Nothing limits a smaller or larger plant: no cap on people or lines. One install runs one plant."
+    },
+    {
+      "q": "Is the demo safe to click around in?",
+      "a": "Yes. Report problems, fix them, run a changeover. Other visitors share the same plant, its setup is view-only, and it starts fresh every night."
+    },
+    {
+      "q": "How do I get help?",
+      "a": "Open an issue on GitHub, or email {{email}}."
+    },
+    {
+      "q": "We already have a whiteboard, a spreadsheet or a CMMS. Why this?",
+      "a": "A whiteboard is wiped at shift change; {{aPP_NAME}} keeps every problem and how it was fixed, so the next person can find it. Most logs and work-order tools record the job but not why it broke; here every fix has a root cause, and Issue Analytics adds them up. It is not a full CMMS: there's no parts inventory (purchase requests are an optional extra), so it can sit next to one."
+    },
+    {
+      "q": "Does it come in Spanish?",
+      "a": "Yes, in beta. The app is translated, and a native speaker who knows a plant floor still has to review the wording. Each person picks their own language, so two operators on the same line can use different ones. Notes stay in the language they were typed in. Another language is a folder of text files to translate."
+    },
+    {
+      "q": "Is it validated for a regulated plant?",
+      "a": "No. It is not a quality management system, and it has not been validated against 21 CFR Part 11, ISO 13485, IATF 16949 or any other standard. It keeps records such plants are asked for: who did what and when, a signature on the actions a plant chooses, and a history that is kept unless the plant itself sets how long to keep it. A plant that needs validated software must validate it for its own use, and keep its records of record in its validated system."
+    },
+    {
+      "q": "What does the AGPL licence mean for my plant?",
+      "a": "Running it as it is, inside your plant, asks nothing of you beyond leaving the licence notices in place. Your plant's records are yours, and setting it up in the app is not changing it. If you change the code, the people who use your changed copy, your own staff included, must be able to get its source. This is a summary, not legal advice: the licence itself is in the repository."
+    },
+    {
+      "q": "How is it kept secure?",
+      "a": "Passwords and PINs are stored only as hashes, an account locks after repeated wrong tries, two-factor sign-in can be required by role, and tokens are kept as hashes and can be revoked. The repository's SECURITY.md says how each is done, what is recorded and for how long, its known limits, and what to do if you think your install was broken into. One person builds it, and no outside security audit has been done."
+    },
+    {
+      "q": "How does a technician hear about a call?",
+      "a": "On the board, which updates by itself, and on a wall display that can sound for an urgent call. Your plant's rules can also send it to their notices in the app, by email, or to your Teams, Slack or Telegram channel, which is what rings a phone: there is no phone app, and the app sends no push notices of its own."
+    },
+    {
+      "q": "Does it track my people?",
+      "a": "Reports, fixes and notes carry the name of whoever made them, so the next shift knows who to ask. A page called \"Who can fix what\" names who has been fixing each problem, to show where the plant depends on one person; only people you give that permission see it. Personal statistics and rankings, and attendance points, exist and are off unless your plant switches them on. Tell your people what is on before you start."
+    }
+  ],
+  "faqHeading": "Questions",
+  "final": {
+    "heading": "See it for yourself in two minutes.",
+    "lead": "See four things hiding in a working plant's data, then fix a problem yourself as the technician.",
+    "tour": "Take the tour",
+    "install": "Install it yourself"
+  },
+  "plants": {
+    "cookie": {
+      "hero": {
+        "label": "Three steps in {{aPP_NAME}}. An operator reports a film break in three taps. The technician sees it happened 15 times on Line 3: the roll was changed 14 times, until the history showed the splice table was 3 mm out. The plant manager sees worn infeed guides are behind almost 40 percent of all problems.",
+        "report": {
+          "person": "Jo, operator, Line 3",
+          "tiles": [
+            "Film break",
+            "Product jam",
+            "Wrapper misfeed",
+            "Underweight pack"
+          ]
+        },
+        "fix": {
+          "person": "Luis, technician",
+          "finding": "Film break on Line 3: seen 15 times. The roll was changed 14 times, and it kept breaking.",
+          "usual": "Last fix, from the history: the splice table was 3 mm out. No break since."
+        },
+        "forGood": {
+          "person": "Maria, plant manager",
+          "bars": [
+            {
+              "label": "Worn infeed guide",
+              "value": "almost 40%"
+            },
+            {
+              "label": "Dirty or misaligned sensor"
+            },
+            {
+              "label": "Dough out of spec"
+            }
+          ],
+          "caption": "Worn infeed guides are behind almost 40% of all problems. That is the next fix."
+        }
+      },
+      "lead": "StaySolved Cookie Co. has 3 lines, 3 shifts, 19 people and 13 weeks of history. The tour stops at four things hiding in its data.",
+      "tourStops": [
+        {
+          "label": "Where problems come from",
+          "finding": "Almost 40% of all problems trace back to worn infeed guides.",
+          "title": "One cause behind almost 40% of problems",
+          "body": "{count} of {total} problems in 13 weeks trace back to worn infeed guides. The problem list says product jam. The root cause says why.",
+          "next": "Next: night shift",
+          "bodyWaiting": "Almost 40% of the problems in 13 weeks trace back to worn infeed guides. The problem list says product jam. The root cause says why."
+        },
+        {
+          "label": "Fix time by shift",
+          "finding": "Night shift takes twice as long to fix things.",
+          "title": "Night shift takes twice as long",
+          "body": "Median fix time is about 65 minutes on third shift and about 30 on the other two. The next stop shows why.",
+          "next": "Next: the reason"
+        },
+        {
+          "label": "Line 3 history",
+          "finding": "The tech notes say why: the parts crib is locked at night.",
+          "title": "The reason is in a tech's note",
+          "body": "Written on Line 3 at {time}. One likely fix: a key for night shift.",
+          "quote": "Waiting for parts: the parts crib is locked at night, called the on-call supervisor for the key.",
+          "quoteBy": "Ray Nolan, technician, third shift",
+          "opens": "This stop opens Line 3 history",
+          "next": "Next: changeovers",
+          "bodyNight": "Written on Line 3 at night. One likely fix: a key for night shift."
+        },
+        {
+          "label": "Changeovers",
+          "finding": "The allergen changeover was cut in half, from about 110 to about 55 minutes.",
+          "title": "A changeover cut in half",
+          "body": "The allergen changeover on Line 3 (the PB Die → Choc Chip Die 3 line) went from about 110 to about 55 minutes after a SMED project. Every changeover is timed, so the drop is plain to see.",
+          "opens": "This stop opens Changeovers",
+          "next": "Now fix one as Luis"
+        }
+      ],
+      "roles": {
+        "operator": {
+          "short": "Operator",
+          "text": "Runs a line. Reports problems and watches them get picked up."
+        },
+        "technician": {
+          "short": "Technician",
+          "text": "Fixes the lines: picks up problems, logs the fix and root cause, does PM."
+        },
+        "supervisor": {
+          "short": "Shift supervisor",
+          "text": "Leads a shift: the shift report, changeovers and open problems."
+        },
+        "quality_tech": {
+          "short": "Quality technician",
+          "text": "Owns quality holds, like the metal detector reject on Line 1."
+        },
+        "plant_manager": {
+          "short": "Plant manager",
+          "text": "Sees the whole plant: analytics, changeovers and PM."
+        },
+        "admin": {
+          "short": "Administrator",
+          "text": "Sets the plant up: lines, people, wording and modules."
+        }
+      }
+    },
+    "medical": {
+      "hero": {
+        "label": "Three steps in {{aPP_NAME}}. An assembler reports a fixture jam in three taps. The technician sees it happened about 30 times on Catheter Cell 3 and most were a worn fixture. The plant manager sees weak bonds more than doubled while the UV lamp check was skipped.",
+        "report": {
+          "person": "Rosa, assembler, Catheter Cell 3",
+          "tiles": [
+            "Fixture jam",
+            "Weak bond (pull test fail)",
+            "Leak test fail",
+            "Label misprint"
+          ]
+        },
+        "fix": {
+          "person": "Diego, technician",
+          "finding": "Fixture jam on Catheter Cell 3: seen about 30 times. Most were a worn fixture.",
+          "usual": "Repairing the fixture: back within a week most times. Where the setup was off the process sheet, resetting it held."
+        },
+        "forGood": {
+          "person": "Helen, plant manager",
+          "bars": [
+            {
+              "label": "UV lamp check skipped",
+              "value": "about 9 a week"
+            },
+            {
+              "label": "UV lamp check done"
+            }
+          ],
+          "caption": "Weak bonds on IV Cell 2 more than doubled while the UV lamp check was skipped."
+        }
+      },
+      "lead": "StaySolved Medical has 3 cells, 3 shifts, 16 people and 13 weeks of history. The tour stops at four things hiding in its data. Demo data. The app is not a QMS and is not validated (see the questions below).",
+      "tourStops": [
+        {
+          "label": "Where problems come from",
+          "finding": "Weak bonds on IV Cell 2 more than doubled while the UV lamp check was skipped.",
+          "title": "Weak bonds doubled while a check was skipped",
+          "body": "On IV Cell 2's UV bonding station, weak bonds ran at about 9 a week while the UV lamp check was skipped, against about 4 otherwise. Once the lamps were measured and replaced, they dropped back, and quality held and pull-tested every lot made meanwhile.",
+          "next": "Next: a repeat problem"
+        },
+        {
+          "label": "A repeat problem",
+          "finding": "Leak test failures were blamed on parts for weeks. The cause was a flat O-ring.",
+          "title": "Weeks of the wrong fix",
+          "body": "Leak test failures on IV Cell 2 were blamed on connector lots: quarantine, retest, and again a few days later. Then a technician wrote this:",
+          "quote": "Good parts fail too, and only on nest 2. The O-ring on nest 2 of the leak test fixture is flattened.",
+          "opens": "This stop opens IV Cell 2 history",
+          "next": "Next: after changeovers"
+        },
+        {
+          "label": "After changeovers",
+          "finding": "Most tubing size problems on Extrusion 1 come within an hour of a die change.",
+          "title": "Trouble right after die changes",
+          "body": "Most tubing size problems on Extrusion 1 come within an hour of a die change, while the new die comes up to temperature. The line's history shows each die change and what followed.",
+          "opens": "This stop opens Extrusion 1 history",
+          "next": "Next: a quality hold"
+        },
+        {
+          "label": "Quality holds",
+          "finding": "A drifting sealer put 2,400 catheters on hold, reworked before sterilization.",
+          "title": "A hold, start to finish",
+          "body": "A drifting sealer thermocouple put 2,400 catheters on hold. The history shows the report, the root cause and the fix; the lot was reworked before sterilization.",
+          "opens": "This stop opens Catheter Cell 3 history",
+          "next": "Now fix one as Diego"
+        }
+      ],
+      "roles": {
+        "operator": {
+          "short": "Assembler",
+          "text": "Builds product in a cell. Reports problems and watches them get picked up."
+        },
+        "technician": {
+          "short": "Technician",
+          "text": "Keeps the cells running: picks up problems, logs the fix and root cause, does PM."
+        },
+        "supervisor": {
+          "short": "Production supervisor",
+          "text": "Leads a shift: the shift report, changeovers and open problems."
+        },
+        "quality_tech": {
+          "short": "Quality engineer",
+          "text": "Owns holds, like the seal strength failure on Catheter Cell 3."
+        },
+        "plant_manager": {
+          "short": "Plant manager",
+          "text": "Sees the whole plant: analytics, changeovers and PM."
+        },
+        "admin": {
+          "short": "Administrator",
+          "text": "Sets the plant up: cells, people, wording and modules."
+        }
+      }
+    },
+    "automotive": {
+      "hero": {
+        "label": "Three steps in {{aPP_NAME}}. An operator reports a bad weld in three taps. The technician sees it happened about 70 times on Weld Cell 4 and most were worn weld tips. The plant manager sees dirty or misaligned sensors are behind almost a quarter of all problems.",
+        "report": {
+          "person": "Jose, operator, Weld Cell 4",
+          "tiles": [
+            "Bad weld",
+            "Robot fault",
+            "Fixture clamp fault",
+            "Weld nut feeder jam"
+          ]
+        },
+        "fix": {
+          "person": "Pete, technician",
+          "finding": "Bad weld on Weld Cell 4: seen about 70 times. Most were worn weld tips.",
+          "usual": "The tips were dressed and the caps changed each time, and it was back within a week nearly every time."
+        },
+        "forGood": {
+          "person": "Frank, plant manager",
+          "bars": [
+            {
+              "label": "Dirty or misaligned sensor",
+              "value": "23%"
+            },
+            {
+              "label": "Feeder not set to the setup sheet"
+            },
+            {
+              "label": "Worn punch"
+            }
+          ],
+          "caption": "Dirty or misaligned sensors are behind almost a quarter of all problems. That is the next fix."
+        }
+      },
+      "lead": "StaySolved Auto Parts has 3 presses, a weld cell, 3 shifts, 18 people and 13 weeks of history. The tour stops at four things hiding in its data.",
+      "tourStops": [
+        {
+          "label": "Changeovers",
+          "finding": "Die changes on Press 1 went from about 110 to 40 minutes.",
+          "title": "Die changes cut by almost two thirds",
+          "body": "Die changes on Press 1 took about 110 minutes until die carts and quick clamps arrived; now they take about 40. Every die change is timed, so the drop is plain to see.",
+          "opens": "This stop opens Changeovers",
+          "next": "Next: a repeat problem"
+        },
+        {
+          "label": "A repeat problem",
+          "finding": "Split parts were blamed on the steel for weeks. The cause was a clogged lube nozzle.",
+          "title": "Weeks of the wrong fix",
+          "body": "Split parts on Press 3 were blamed on the steel: the coil was changed again and again. Then a technician wrote this:",
+          "quote": "The splits are always on the same corner, whatever the coil. The lube nozzle over that corner is clogged with dried lube.",
+          "opens": "This stop opens Press 3 history",
+          "next": "Next: where problems come from"
+        },
+        {
+          "label": "Where problems come from",
+          "finding": "Bad welds on Weld Cell 4 more than tripled while the tip dresser PM was skipped.",
+          "title": "Bad welds while a PM was skipped",
+          "body": "Bad welds at Weld Cell 4's first robot more than tripled in the weeks the tip dresser's cutter change was skipped, and fell once it was done again.",
+          "next": "Next: a quality hold"
+        },
+        {
+          "label": "Quality holds",
+          "finding": "A missing weld nut put 640 seat frames on hold for a sort.",
+          "title": "A hold, start to finish",
+          "body": "A missing weld nut got past a vision check set to warn instead of stop. 640 seat frames were held and sorted; the history shows the report, the root cause and the fix.",
+          "opens": "This stop opens Weld Cell 4 history",
+          "next": "Now fix one as Pete"
+        }
+      ],
+      "roles": {
+        "operator": {
+          "short": "Operator",
+          "text": "Runs a press or the weld cell. Reports problems and watches them get picked up."
+        },
+        "technician": {
+          "short": "Technician",
+          "text": "Keeps the presses and robots running: logs each fix and its root cause, does PM."
+        },
+        "supervisor": {
+          "short": "Shift supervisor",
+          "text": "Leads a shift: the shift report, die changes and open problems."
+        },
+        "quality_tech": {
+          "short": "Quality inspector",
+          "text": "Owns holds and sorts, like the missing weld nut on Weld Cell 4."
+        },
+        "plant_manager": {
+          "short": "Plant manager",
+          "text": "Sees the whole plant: analytics, die change times and PM."
+        },
+        "admin": {
+          "short": "Administrator",
+          "text": "Sets the plant up: machines, tools, people and modules."
+        }
+      }
+    }
+  },
+  "landingPage": {
+    "demoPlants": "Demo plants",
+    "stop": "STOP {{value}}",
+    "screensFrom": "Screens from the demo plant, {{plant}}, with its demo data."
+  },
+  "installPage": {
+    "runOnYourOwnServer": "Run {{aPP_NAME}} on your own server",
+    "oneDockerCommandStartsThe": "One Docker command starts the app and its database. Use a spare PC at the plant, a company server or a small cloud VM. Your data stays on that machine, unless you switch on an extra such as the AI assistant, alerts or cloud photo storage, which send what they need to the service you chose.",
+    "whatYouNeed": "What you need",
+    "linuxWindowsOrMacosWith": "Linux, Windows or macOS, with Docker Compose 2.24 or newer and git.",
+    "aComputerWithDocker": "A computer with Docker.",
+    "and10GbOfDisk": "and 10 GB of disk to start on Linux. On Windows and macOS, Docker Desktop needs 8 GB of memory.",
+    "n2CpuCores2Gb": "2 CPU cores, 2 GB of memory",
+    "noOtherServicesNeeded": "then an afternoon to set up your plant. No other services needed.",
+    "about10Minutes": "About 10 minutes until it runs,",
+    "installInFourSteps": "Install in four steps",
+    "getTheCode": "Get the code",
+    "downloadTheCode": "Download the code",
+    "cloneCommands": "git clone {{githubUrl}} staysolved\ncd staysolved\ngit checkout v0.1.0    # the latest release",
+    "setYourSecret": "Set your secret",
+    "copyTheSettingsFileThen": "Copy the settings file, then set",
+    "inItToALong": "in it to a long random string. Everything else is optional.",
+    "jwtSecret": "JWT_SECRET",
+    "createTheSettingsFile": "Create the settings file",
+    "cpServerEnvExampleServer": "cp server/.env.example server/.env\nopenssl rand -hex 32    # paste the result after JWT_SECRET=",
+    "startIt": "Start it",
+    "dockerComposeUpD": "docker compose up -d",
+    "startTheAppAndIts": "Start the app and its database",
+    "orTheServerSAddress": ", or the server's address on port 5000 from another computer.",
+    "httpLocalhost5000": "http://localhost:5000",
+    "createTheFirstAdministrator": "Create the first administrator",
+    "theSignInPageAsks": "The sign-in page asks for the first administrator and a setup code, so nobody else gets there first. This command shows the code:",
+    "lookAroundTheDemoPlant": "Look around the demo plant first",
+    "loadTheDemoPlant": "Load StaySolved Cookie Co., with 13 weeks of history, into its own database, and start the app on it. Your own plant's database is left alone.",
+    "loadAndOpenTheDemo": "Load and open the demo plant",
+    "dockerComposeRunRmApp": "docker compose run --rm app npm run seed\nMONGO_DB_NAME=staysolved-cookie docker compose up -d",
+    "run": "Run",
+    "againToGoBackTo": "again to go back to your own plant. For the medical or automotive plant, add",
+    "or": "(or",
+    "toTheFirstCommandAnd": ") to the first command and open",
+    "packMedical": "-- --pack medical",
+    "automotive": "automotive",
+    "medicalDatabase": "staysolved-medical",
+    "automotiveDatabase": "staysolved-automotive",
+    "reachItFromAnywhere": "Reach it from anywhere",
+    "onThePlantNetworkPeople": "On the plant network, people open",
+    "toUseItOverThe": ". To use it over the internet, put HTTPS in front of it. With Caddy, which gets the certificate for you, this is its whole configuration; the README has the other three steps, such as closing port 5000:",
+    "httpServerAddress5000": "http://server-address:5000",
+    "caddyfile": "Caddyfile",
+    "caddyfileExample": "staysolved.example.com {\n  reverse_proxy localhost:5000\n}",
+    "keepItSafeAndUp": "Keep it safe and up to date",
+    "useHttpsForAnythingOutside": "Use HTTPS for anything outside the plant network, and a long random",
+    "updateWith": "Back up, then update release by release (for example, to v0.2.0 when it exists) with",
+    "and": "and",
+    "gitPull": "git fetch --tags; git checkout v0.2.0",
+    "onWindows": "On Windows",
+    "onAWindows10Or": "On a Windows 10 or 11 PC, install Docker Desktop and Git for Windows and run the same steps in PowerShell; the README's \"On Windows\" lists the differences, and what Docker Desktop asks for: 8 GB of memory and, above 250 employees or $10 million in yearly revenue, a paid subscription. We have not run it on Windows ourselves yet. On Windows Server, create a small Ubuntu virtual machine in Hyper-V, install Docker Engine there (free) and run them inside it. The database needs a processor with AVX: Intel Core and AMD processors have had it since about 2011; many Celeron, Pentium and Atom processors don't. The README says how to check.",
+    "optionalExtras": "Optional extras",
+    "eachOneSwitchesOnWhen": "Each one switches on when you add its settings to",
+    "merlinTheAiAssistantAn": ": {{ai}}, the AI assistant (an OpenAI, Anthropic or Google key); alerts in Microsoft Teams, Slack, Telegram or any webhook; email; and photos in S3-compatible storage or Cloudinary. Without them, photos are saved on the server.",
+    "serverEnv": "server/.env",
+    "theReadmeInTheRepository": "The README in the repository has the settings, MongoDB Atlas, and how to run it without Docker.",
+    "readTheFullGuideOn": "Read the full guide on GitHub",
+    "tryTheLiveDemoFirst": "Try the live demo first",
+    "firstStart": "The first command downloads the released app. If there is no release for your version yet, the second builds it on this computer, which takes several minutes. If Docker says port 5000 is in use (on a Mac, AirPlay Receiver uses it), the README says how to pick another. When docker compose ps shows the app as healthy, open",
+    "backUpWith": "Back up the database with the two commands below, and keep the copy somewhere else with a copy of server/.env (the keys saved in the app need its secret). The README has the same for photos, a script that does it every night, and how to restore.",
+    "pullAndStart": "docker compose pull app\ndocker compose up -d",
+    "dockerComposeLogsApp": "docker compose logs app",
+    "aShortSetupThen": ". A short setup then covers the plant's name, shifts, the words your plant uses and your first lines.",
+    "dockerComposePullApp": "docker compose pull",
+    "backUpTheDatabase": "Back up the database",
+    "backupCommands": "docker compose exec mongo mongodump --archive=/tmp/staysolved-db.archive\ndocker compose cp mongo:/tmp/staysolved-db.archive ./staysolved-db.archive",
+    "goBack": "An update can change how records are stored, only forward: to go back, check out the earlier release and restore the backup you took before the update."
+  },
+  "siteLayout": {
+    "loading": "Loading...",
+    "github": "GitHub",
+    "home": "{{aPP_NAME}} home",
+    "main": "Main",
+    "takeTheTour": "Take the tour",
+    "tour": "Tour",
+    "closeMenu": "Close menu",
+    "openMenu": "Open menu",
+    "footer": "Footer",
+    "theTour": "The tour",
+    "installGuide": "Install guide",
+    "agpl30": "AGPL-3.0",
+    "copied": "Copied",
+    "privacy": "Privacy on this demo: to keep it running and safe, the server logs each request's address and browser and keeps only its latest logs (30 MB at most). What you type is shared with other visitors and deleted every night, so don't enter personal information. Questions: {{email}}."
+  }
+}

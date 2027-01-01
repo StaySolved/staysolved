@@ -1,0 +1,17 @@
+{
+  "name": "staysolved",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently -n server,client -c blue,green \"npm run dev --prefix server\" \"npm start --prefix client\"",
+    "dev:demo": "concurrently -n demo-server,demo-client -c magenta,cyan \"cd server && NODE_ENV=${NODE_ENV:-development} MONGO_DB_NAME=${DEMO_DB_NAME:-staysolved-cookie} DEMO_MODE=true PORT=5001 TELEGRAM_BOT_TOKEN= TELEGRAM_CHAT_ID= EMAIL_SMTP_HOST= npx nodemon server.js\" \"cd client && API_PROXY_TARGET=http://localhost:5001 PORT=3001 npm start\"",
+    "meeting": "node server/scripts/meeting.js",
+    "start:server": "npm run dev --prefix server",
+    "start:client": "npm start --prefix client",
+    "install:all": "npm install && npm install --prefix server && npm install --prefix client"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "license": "AGPL-3.0-only"
+}

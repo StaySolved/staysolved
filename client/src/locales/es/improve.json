@@ -1,0 +1,171 @@
+{
+  "audits": {
+    "headings": {
+      "sort": "Clasificar",
+      "setInOrder": "Ordenar",
+      "shine": "Limpiar",
+      "standardize": "Estandarizar",
+      "sustain": "Sostener",
+      "safety": "Seguridad"
+    },
+    "asks": {
+      "sort": "En el área solo está lo que el trabajo necesita",
+      "setInOrder": "Todo tiene un lugar marcado y está en él",
+      "shine": "Pisos, equipos y superficies están limpios",
+      "standardize": "Los estándares del área están a la vista y al día",
+      "sustain": "Las acciones de la última auditoría están hechas",
+      "safety": "Pasillos y salidas están libres y las guardas están puestas"
+    },
+    "recommendations": "Recomendaciones"
+  },
+  "kaizenList": {
+    "dateCreated": "Fecha de creación",
+    "voteScore": "Votos",
+    "priorityLevel": "Prioridad",
+    "allStatuses": "Todos los estados",
+    "pendingReview": "Por revisar",
+    "approved": "Aprobada",
+    "inProgress": "En proceso",
+    "completed": "Hechas",
+    "rejected": "Rechazada",
+    "allImpactAreas": "Todas las áreas de impacto",
+    "costReduction": "Reducción de costos",
+    "qualityImprovement": "Mejora de calidad",
+    "safetyEnhancement": "Mejora de seguridad",
+    "productivityBoost": "Más productividad",
+    "status": "Estado",
+    "impactArea": "Área de impacto",
+    "sortBy": "Ordenar por",
+    "order": "Orden",
+    "newestFirst": "Más recientes primero",
+    "oldestFirst": "Más antiguas primero",
+    "kaizenSuggestions": "Sugerencias {{kaizen}}",
+    "loadingSuggestions": "Cargando las sugerencias...",
+    "totalIdeas": "Total de ideas",
+    "filterSort": "Filtrar y ordenar",
+    "noSuggestionsFound": "No se encontraron sugerencias",
+    "tryAdjustingYourFiltersTo": "Prueba a cambiar los filtros para ver más.",
+    "beTheFirstToSubmit": "¡Sé el primero en enviar una sugerencia de mejora {{kaizen}}!",
+    "showing": "{{shown}} de {{total}} sugerencias",
+    "showingFiltered": "{{shown}} de {{total}} sugerencias (con filtros)",
+    "savedSoFar": "Ahorrado hasta ahora: {{what}}.",
+    "savedOne_one": "{{amount}} {{unit}} ({{count}} kaizen)",
+    "savedOne_other": "{{amount}} {{unit}} ({{count}} kaizens)"
+  },
+  "kaizenForm": {
+    "submitKaizenSuggestion": "Enviar sugerencia {{kaizen}}",
+    "suggestionSubmitted": "¡Sugerencia enviada!",
+    "thankYouForYourImprovement": "Gracias por tu sugerencia de mejora. Se envió para revisión.",
+    "submitAnother": "Enviar otra",
+    "viewAllSuggestions": "Ver todas las sugerencias",
+    "backToSuggestions": "Volver a las sugerencias",
+    "submitting": "Enviando...",
+    "submitSuggestion": "Enviar sugerencia"
+  },
+  "kaizenLeaderboard": {
+    "kaizenLeaderboard": "Tabla de posiciones {{kaizen}}",
+    "loadingLeaderboardData": "Cargando la tabla de posiciones...",
+    "topContributors": "Quienes más aportan",
+    "bestScore": "Mejor puntaje",
+    "totalSuggestions": "Total de sugerencias",
+    "communityLeaderboard": "Tabla de posiciones",
+    "score": "Puntaje:",
+    "suggestions": "Sugerencias:",
+    "approved": "Aprobadas:",
+    "rank": "Lugar",
+    "contributor": "Persona",
+    "score2": "Puntaje",
+    "suggestions2": "Sugerencias",
+    "approved2": "Aprobadas",
+    "lastUpdated": "Actualizado: {{formattedLastUpdate}}",
+    "noContributorsYet": "Todavía no hay participantes",
+    "beTheFirstToSubmit": "¡Envía la primera sugerencia {{kaizen}} y aparece en la tabla!"
+  },
+  "kaizenItem": {
+    "costReduction": "Reducción de costos",
+    "qualityImprovement": "Mejora de calidad",
+    "safetyEnhancement": "Mejora de seguridad",
+    "productivityBoost": "Más productividad",
+    "youDoNotHavePermission": "No tienes permiso para votar sugerencias",
+    "yourVoteHasBeenUpdated": "Tu voto se cambió a {{voteType}}",
+    "failedToSubmitVotePlease": "No se pudo enviar el voto. Inténtalo de nuevo.",
+    "youDoNotHavePermission2": "No tienes permiso para eliminar sugerencias",
+    "areYouSureYouWant": "¿Seguro que quieres eliminar esta sugerencia?",
+    "failedToDeleteSuggestion": "No se pudo eliminar la sugerencia",
+    "youDoNotHavePermission3": "No tienes permiso para cambiar el estado de las sugerencias",
+    "statusUpdatedTo": "Estado cambiado a {{value}}",
+    "failedToUpdateStatus": "No se pudo cambiar el estado",
+    "expectedOutcome": "Resultado esperado",
+    "approve": "Aprobar",
+    "reject": "Rechazar",
+    "startImplementation": "Empezar a implementarla",
+    "delete": "Eliminar",
+    "clickToChangeYourVote": "Haz clic para cambiar tu voto",
+    "worth1Point": "Vale 1 punto",
+    "worth2Points": "Vale 2 puntos",
+    "worth1Point2": "Vale -1 punto",
+    "markDone": "Marcar como hecha",
+    "status": {
+      "pending": "Pendiente",
+      "approved": "Aprobada",
+      "in_progress": "En proceso",
+      "completed": "Hecha",
+      "rejected": "Rechazada"
+    },
+    "voteNames": {
+      "like": "me gusta",
+      "love": "me encanta",
+      "dislike": "no me gusta"
+    },
+    "voteLike_one": "Me gusta esta idea ({{count}} voto)",
+    "voteLike_other": "Me gusta esta idea ({{count}} votos)",
+    "voteLove_one": "Me encanta esta idea ({{count}} voto)",
+    "voteLove_other": "Me encanta esta idea ({{count}} votos)",
+    "voteDislike_one": "No me gusta esta idea ({{count}} voto)",
+    "voteDislike_other": "No me gusta esta idea ({{count}} votos)",
+    "inPlaceBy": "{{name}} la está implementando (está en su lista en Acciones).",
+    "inPlaceByOn": "{{name}} la está implementando, para {{day}} (está en su lista en Acciones).",
+    "whatItSaved": "Lo que ahorró",
+    "saySaved": "Decir lo que ahorró",
+    "savedWhat": "Lo que ahorró",
+    "savedAmount": "Cuánto (opcional)",
+    "savedUnit": "Contado en, p. ej. horas al año",
+    "savedSave": "Guardar",
+    "savedCancel": "Cancelar",
+    "savedFailed": "No se pudo guardar"
+  },
+  "impactSection": {
+    "costReduction": "Reducción de costos",
+    "qualityImprovement": "Mejora de calidad",
+    "safetyEnhancement": "Mejora de seguridad",
+    "productivityBoost": "Más productividad",
+    "high": "Alta",
+    "medium": "Media",
+    "low": "Baja",
+    "impactPriority": "Impacto y prioridad",
+    "impactArea": "Área de impacto",
+    "selectImpactArea": "Elige el área de impacto",
+    "priorityLevel": "Prioridad"
+  },
+  "basicInfoSection": {
+    "suggestionDetails": "Datos de la sugerencia",
+    "title": "Título",
+    "briefTitleForYourImprovement": "Título breve de tu idea de mejora",
+    "description": "Descripción",
+    "describeTheCurrentSituationAnd": "Describe la situación actual y la mejora que propones"
+  },
+  "outcomeSection": {
+    "expectedOutcomeOptional": "Resultado esperado (opcional)",
+    "eGReduceWasteBy": "Ej.: reducir el desperdicio 15%, ahorrar $5,000 al año"
+  },
+  "useKaizenForm": {
+    "yourKaizenSuggestionHasBeen": "¡Tu sugerencia {{kaizen}} se envió!",
+    "submitFailed": "No se pudo enviar la sugerencia. Inténtalo de nuevo."
+  },
+  "useKaizenList": {
+    "failedToLoadSuggestionsPlease": "No se pudieron cargar las sugerencias. Inténtalo de nuevo."
+  },
+  "useKaizenLeaderboard": {
+    "failedToLoadLeaderboardPlease": "No se pudo cargar la tabla de posiciones. Inténtalo de nuevo."
+  }
+}

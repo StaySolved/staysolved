@@ -1,0 +1,171 @@
+{
+  "saved": "Guardado",
+  "failed": "No funcionó",
+  "pick": "Elige uno",
+  "save": "Guardar",
+  "hours": "{{hours}} h",
+  "states": {
+    "asked": "Espera respuesta",
+    "approved": "Aprobado",
+    "refused": "Rechazado",
+    "cancel_asked": "Pidió cancelarlo",
+    "cancelled": "Cancelado"
+  },
+  "kinds": {
+    "opening": "saldo inicial",
+    "earned": "ganado",
+    "taken": "tomado",
+    "returned": "devuelto",
+    "carried": "traspasado",
+    "expired": "vencido",
+    "corrected": "corregido"
+  },
+  "mine": {
+    "title": "Mis permisos",
+    "balances": "Lo que tengo",
+    "requests": "Mis días libres",
+    "noRequests": "Aún no has pedido días libres",
+    "cancel": "Cancelarlo",
+    "record": "Mi expediente",
+    "ledger": "Cada cambio en mis saldos"
+  },
+  "ask": {
+    "title": "Pedir días libres",
+    "type": "Tipo de permiso",
+    "hours": "Parte de un día: horas (opcional)",
+    "from": "Desde",
+    "to": "Hasta (opcional)",
+    "note": "Nota (opcional)",
+    "costs": "Cuesta {{hours}} h",
+    "then": "tendrás {{hours}} h entonces",
+    "others": "Libres entonces de tu cuadrilla u oficio: {{names}}",
+    "nobodyOff": "nadie de tu cuadrilla u oficio está libre entonces",
+    "send": "Pedirlo",
+    "failed": "Eso no se puede pedir"
+  },
+  "answer": {
+    "title_one": "{{count}} solicitud te espera",
+    "title_other": "{{count}} solicitudes te esperan",
+    "why": "Por qué se rechaza",
+    "over": "Por qué pasa de cuántos pueden estar libres (donde pasa)",
+    "approve": "Aprobar",
+    "refuse": "Rechazar"
+  },
+  "points": {
+    "mine": "Mis puntos de asistencia: {{total}}",
+    "theirs": "Puntos de asistencia: {{total}}",
+    "takenBack": "retirado: {{why}}",
+    "dropped": "ya no cuenta",
+    "why": "Por qué se retira",
+    "takeBack": "Retirarlo"
+  },
+  "people": {
+    "title": "Personas y permisos",
+    "pick": "Persona",
+    "group": "Grupo",
+    "noGroup": "Sin grupo",
+    "hired": "Empezó el",
+    "correct": "Corregir un saldo",
+    "fixHours": "Horas (más, o menos con un signo menos)",
+    "reason": "Motivo",
+    "saveCorrection": "Corregirlo",
+    "record": "Expediente"
+  },
+  "off": {
+    "title": "Quién está libre",
+    "by": "Agrupar por",
+    "byWhat": {
+      "crew": "Cuadrilla",
+      "trades": "Oficio",
+      "areas": "Área"
+    },
+    "noGroup": "Ninguno",
+    "nobody": "Nadie está libre estas dos semanas",
+    "off": "libre",
+    "byMonth": "Ausencias por mes"
+  },
+  "payroll": {
+    "title": "Nómina",
+    "day": "Un día del periodo de pago",
+    "period": "del {{from}} al {{to}}",
+    "closed": "Cerrado: enviado",
+    "none": "No se tomaron horas en este periodo",
+    "download": "Descargar como hoja de cálculo",
+    "close": "Cerrar el periodo: ya se envió",
+    "closedNow": "El periodo está cerrado",
+    "yes": "Sí",
+    "columns": {
+      "name": "Persona",
+      "badge": "Gafete",
+      "payCode": "Código de pago",
+      "hours": "Horas",
+      "change": "Un cambio a un periodo anterior"
+    }
+  },
+  "setup": {
+    "title": "Configuración de RR. HH.",
+    "noLaw": "La aplicación no conoce la ley laboral de ningún país. Escribe tus propias reglas: nada aquí dice que una regla cumple una ley.",
+    "year": "El año de permisos y el periodo de pago",
+    "yearStarts": "El año de permisos empieza",
+    "starts": {
+      "calendar": "Con el año calendario",
+      "date": "En una fecha",
+      "hire": "En la fecha de inicio de cada persona"
+    },
+    "yearDate": "La fecha (MM-DD)",
+    "payPeriod": "Periodo de pago",
+    "lengths": {
+      "week": "Una semana",
+      "two_weeks": "Dos semanas",
+      "half_month": "Quincena",
+      "month": "Un mes"
+    },
+    "payAnchor": "Un día en que empieza un periodo de pago",
+    "rules": "Cómo se ganan los permisos",
+    "ruleSays": "{{type}}, {{group}}: {{hours}} h al año, {{mode}}",
+    "mode": "Se gana",
+    "modes": {
+      "year_start": "al inicio del año de permisos",
+      "each_month": "una parte cada mes"
+    },
+    "hoursPerYear": "Horas al año",
+    "waitDays": "Días de espera después de empezar",
+    "maxHeld": "Lo más que se puede tener (h, opcional)",
+    "carryOver": "Horas que se traspasan (opcional: todas)",
+    "carryExpires": "Meses tras los que vence lo traspasado (0: nunca)",
+    "advance": "Horas que se pueden tomar antes de tenerlas",
+    "firstYear": "Un primer año incompleto",
+    "firstYears": {
+      "share": "Una parte",
+      "full": "Todo",
+      "none": "Nada"
+    },
+    "addRule": "Agregar la regla",
+    "earnNow": "Ganar ahora",
+    "openings": "Saldos iniciales",
+    "openingsFile": "Desde un archivo",
+    "openingsIntro": "Una fila por persona y tipo de permiso. Una persona y tipo que ya tiene saldo inicial se deja como está.",
+    "exampleName": "saldos-iniciales.csv",
+    "columns": {
+      "person": "persona",
+      "type": "tipo",
+      "hours": "horas",
+      "at": "desde"
+    },
+    "columnHelp": {
+      "person": "Su correo, número de gafete o nombre",
+      "type": "La clave del tipo de permiso, p. ej. vacation",
+      "hours": "El saldo en horas",
+      "at": "El día desde el que cuenta (opcional)"
+    },
+    "shutdowns": "Registrar un paro como permiso",
+    "book": "Registrarlo",
+    "recordFields": "Los campos de un expediente",
+    "area": "Dónde va {{name}}",
+    "areas": {
+      "contact": "datos de contacto",
+      "record": "el expediente"
+    },
+    "officeOnly": "Solo oficina (nunca se muestra a la persona)"
+  }
+}

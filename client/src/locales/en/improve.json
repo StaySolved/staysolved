@@ -1,0 +1,171 @@
+{
+  "audits": {
+    "headings": {
+      "sort": "Sort",
+      "setInOrder": "Set in order",
+      "shine": "Shine",
+      "standardize": "Standardize",
+      "sustain": "Sustain",
+      "safety": "Safety"
+    },
+    "asks": {
+      "sort": "Only what is needed for the work is in the area",
+      "setInOrder": "Everything has a marked place and is in it",
+      "shine": "Floors, equipment and surfaces are clean",
+      "standardize": "The standards for the area are posted and up to date",
+      "sustain": "The actions from the last audit are done",
+      "safety": "Walkways and exits are clear and guards are in place"
+    },
+    "recommendations": "Recommendations"
+  },
+  "kaizenList": {
+    "dateCreated": "Date Created",
+    "voteScore": "Vote Score",
+    "priorityLevel": "Priority Level",
+    "allStatuses": "All Statuses",
+    "pendingReview": "Pending Review",
+    "approved": "Approved",
+    "inProgress": "In Progress",
+    "completed": "Done",
+    "rejected": "Rejected",
+    "allImpactAreas": "All Impact Areas",
+    "costReduction": "Cost Reduction",
+    "qualityImprovement": "Quality Improvement",
+    "safetyEnhancement": "Safety Enhancement",
+    "productivityBoost": "Productivity Boost",
+    "status": "Status",
+    "impactArea": "Impact Area",
+    "sortBy": "Sort By",
+    "order": "Order",
+    "newestFirst": "Newest First",
+    "oldestFirst": "Oldest First",
+    "kaizenSuggestions": "{{kaizen}} Suggestions",
+    "loadingSuggestions": "Loading suggestions...",
+    "totalIdeas": "Total Ideas",
+    "filterSort": "Filter & Sort",
+    "noSuggestionsFound": "No suggestions found",
+    "tryAdjustingYourFiltersTo": "Try adjusting your filters to see more results.",
+    "beTheFirstToSubmit": "Be the first to submit a {{kaizen}} improvement suggestion!",
+    "showing": "Showing {{shown}} of {{total}} suggestions",
+    "showingFiltered": "Showing {{shown}} of {{total}} suggestions (filtered)",
+    "savedSoFar": "Saved so far: {{what}}.",
+    "savedOne_one": "{{amount}} {{unit}} ({{count}} kaizen)",
+    "savedOne_other": "{{amount}} {{unit}} ({{count}} kaizens)"
+  },
+  "kaizenForm": {
+    "submitKaizenSuggestion": "Submit {{kaizen}} Suggestion",
+    "suggestionSubmitted": "Suggestion Submitted!",
+    "thankYouForYourImprovement": "Thank you for your improvement suggestion. It has been submitted for review.",
+    "submitAnother": "Submit Another",
+    "viewAllSuggestions": "View All Suggestions",
+    "backToSuggestions": "Back to Suggestions",
+    "submitting": "Submitting...",
+    "submitSuggestion": "Submit Suggestion"
+  },
+  "kaizenLeaderboard": {
+    "kaizenLeaderboard": "{{kaizen}} Leaderboard",
+    "loadingLeaderboardData": "Loading leaderboard data...",
+    "topContributors": "Top Contributors",
+    "bestScore": "Best Score",
+    "totalSuggestions": "Total Suggestions",
+    "communityLeaderboard": "Community Leaderboard",
+    "score": "Score:",
+    "suggestions": "Suggestions:",
+    "approved": "Approved:",
+    "rank": "Rank",
+    "contributor": "Contributor",
+    "score2": "Score",
+    "suggestions2": "Suggestions",
+    "approved2": "Approved",
+    "lastUpdated": "Last updated: {{formattedLastUpdate}}",
+    "noContributorsYet": "No contributors yet",
+    "beTheFirstToSubmit": "Be the first to submit a {{kaizen}} suggestion and appear on the leaderboard!"
+  },
+  "kaizenItem": {
+    "costReduction": "Cost Reduction",
+    "qualityImprovement": "Quality Improvement",
+    "safetyEnhancement": "Safety Enhancement",
+    "productivityBoost": "Productivity Boost",
+    "youDoNotHavePermission": "You do not have permission to vote on suggestions",
+    "yourVoteHasBeenUpdated": "Your vote has been updated to {{voteType}}",
+    "failedToSubmitVotePlease": "Failed to submit vote. Please try again.",
+    "youDoNotHavePermission2": "You do not have permission to delete suggestions",
+    "areYouSureYouWant": "Are you sure you want to delete this suggestion?",
+    "failedToDeleteSuggestion": "Failed to delete suggestion",
+    "youDoNotHavePermission3": "You do not have permission to change suggestion status",
+    "statusUpdatedTo": "Status updated to {{value}}",
+    "failedToUpdateStatus": "Failed to update status",
+    "expectedOutcome": "Expected Outcome",
+    "approve": "Approve",
+    "reject": "Reject",
+    "startImplementation": "Start Implementation",
+    "delete": "Delete",
+    "clickToChangeYourVote": "Click to change your vote",
+    "worth1Point": "Worth 1 point",
+    "worth2Points": "Worth 2 points",
+    "worth1Point2": "Worth -1 point",
+    "markDone": "Mark as done",
+    "status": {
+      "pending": "Pending",
+      "approved": "Approved",
+      "in_progress": "In progress",
+      "completed": "Done",
+      "rejected": "Rejected"
+    },
+    "voteNames": {
+      "like": "like",
+      "love": "love",
+      "dislike": "dislike"
+    },
+    "voteLike_one": "Like this idea ({{count}} like)",
+    "voteLike_other": "Like this idea ({{count}} likes)",
+    "voteLove_one": "Love this idea ({{count}} love)",
+    "voteLove_other": "Love this idea ({{count}} loves)",
+    "voteDislike_one": "Dislike this idea ({{count}} dislike)",
+    "voteDislike_other": "Dislike this idea ({{count}} dislikes)",
+    "inPlaceBy": "{{name}} is putting it in place (it is in their list under Actions).",
+    "inPlaceByOn": "{{name}} is putting it in place, by {{day}} (it is in their list under Actions).",
+    "whatItSaved": "What it saved",
+    "saySaved": "Say what it saved",
+    "savedWhat": "What it saved",
+    "savedAmount": "How much (optional)",
+    "savedUnit": "Counted in, e.g. hours a year",
+    "savedSave": "Save",
+    "savedCancel": "Cancel",
+    "savedFailed": "That could not be saved"
+  },
+  "impactSection": {
+    "costReduction": "Cost Reduction",
+    "qualityImprovement": "Quality Improvement",
+    "safetyEnhancement": "Safety Enhancement",
+    "productivityBoost": "Productivity Boost",
+    "high": "High",
+    "medium": "Medium",
+    "low": "Low",
+    "impactPriority": "Impact & Priority",
+    "impactArea": "Impact Area",
+    "selectImpactArea": "Select impact area",
+    "priorityLevel": "Priority Level"
+  },
+  "basicInfoSection": {
+    "suggestionDetails": "Suggestion Details",
+    "title": "Title",
+    "briefTitleForYourImprovement": "Brief title for your improvement idea",
+    "description": "Description",
+    "describeTheCurrentSituationAnd": "Describe the current situation and your proposed improvement"
+  },
+  "outcomeSection": {
+    "expectedOutcomeOptional": "Expected Outcome (optional)",
+    "eGReduceWasteBy": "e.g., Reduce waste by 15%, save $5,000 annually"
+  },
+  "useKaizenForm": {
+    "yourKaizenSuggestionHasBeen": "Your {{kaizen}} suggestion has been submitted successfully!",
+    "submitFailed": "Failed to submit suggestion. Please try again."
+  },
+  "useKaizenList": {
+    "failedToLoadSuggestionsPlease": "Failed to load suggestions. Please try again."
+  },
+  "useKaizenLeaderboard": {
+    "failedToLoadLeaderboardPlease": "Failed to load leaderboard. Please try again."
+  }
+}

@@ -1,0 +1,73 @@
+# Server API tests (server/tests), the client's tests and a client build on every push to main
+# and on every pull request.
+# Runs against a throwaway in-memory MongoDB (mongodb-memory-server): no database,
+# secrets or AI keys are used, so nothing outside the runner is touched and it costs nothing.
+name: Server tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+  # The release image runs these first and is published only when they pass (image.yml)
+  workflow_call:
+
+permissions:
+  contents: read
+
+jobs:
+  server-tests:
+    runs-on: ubuntu-latest
+    # The first run also downloads MongoDB
+    timeout-minutes: 40
+    defaults:
+      run:
+        working-directory: server
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      # The MongoDB binary mongodb-memory-server downloads (about 100 MB)
+      - uses: actions/cache@v4
+        with:
+          path: server/node_modules/.cache/mongodb-memory-server
+          key: mongodb-binaries-${{ runner.os }}-${{ hashFiles('server/package.json') }}
+
+      # Exactly the versions in package-lock.json
+      - name: Install
+        run: npm ci --no-audit --no-fund
+
+      - name: Lint
+        run: npm run lint
+
+      - name: Test
+        run: npm test
+
+  client-build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: client
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: Install
+        run: npm ci --no-audit --no-fund
+
+      - name: Lint
+        run: npx eslint src vite.config.mjs
+
+      - name: Test
+        run: npm test
+
+      # Built the way the Docker image builds it
+      - name: Build
+        run: npm run build

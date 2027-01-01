@@ -1,0 +1,7 @@
+# Every text file is stored with Unix line endings (LF), whatever machine it was written on.
+# Git works out which files are text; pictures, fonts and PDFs are left alone.
+* text=auto eol=lf
+
+# Windows batch files only run reliably with Windows line endings
+*.bat text eol=crlf
+*.cmd text eol=crlf

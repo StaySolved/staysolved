@@ -1,0 +1,16 @@
+# Never in the image: secrets, local data, installed packages and builds (rebuilt inside)
+**/.env
+**/.env.*
+!**/.env.example
+**/node_modules
+client/build
+server/uploads
+server/logs
+backups
+**/*.log
+.git
+.github
+.claude
+docs
+gateway-service
+**/coverage

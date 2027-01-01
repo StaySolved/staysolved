@@ -1,0 +1,102 @@
+# Dependencies
+node_modules/
+/client/node_modules/
+/server/node_modules/
+/.pnp
+.pnp.js
+bower_components/
+jspm_packages/
+yarn.lock
+.yarn-integrity
+
+# Environment Variables (they hold keys). The .example files are the only ones kept.
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Keys and certificates
+*.pem
+*.key
+*.p12
+
+# Build Output
+/build/
+/client/build/
+/server/build/
+/dist/
+.next
+.nuxt
+.vuepress/dist
+.serverless/
+
+# Debug & Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.debug
+debug.log
+.npm
+.node_repl_history
+.eslintcache
+
+# Testing
+coverage/
+/client/coverage/
+/server/coverage/
+.nyc_output/
+__tests__/coverage/
+lib-cov/
+
+# Runtime Data
+pids/
+*.pid
+*.seed
+*.pid.lock
+.grunt
+.lock-wscript
+
+# Cache
+.cache
+.fusebox/
+.dynamodb/
+
+# Compiled Binary Addons
+build/Release
+
+# TypeScript
+typings/
+
+# Temporary Files
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+tmp/
+temp/
+
+# IDE & Editor Files
+.idea/
+.vscode/
+.claude/
+*.sublime-project
+.sublime-workspace
+*.njsproj
+*.sln
+.project
+.settings/
+
+# Upload Directories
+uploads/
+
+# Database
+data/db/
+
+# What deploy/backup.sh makes: the plant's records and photos
+/backups/
+
+# Written by client/scripts/third-party-notices.js at each build
+client/public/third-party-notices.txt
+

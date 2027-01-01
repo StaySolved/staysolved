@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Environment files (contain secrets)
+.env
+.env.local
+.env.production
+
+# Logs
+logs/
+*.log
+
+# Buffer data
+buffer/*.json
+
+# Certificates (contain private keys)
+certs/*.pem
+certs/*.key
+certs/*.crt
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Build artifacts
+dist/
+build/

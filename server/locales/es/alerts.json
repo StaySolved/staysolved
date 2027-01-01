@@ -1,0 +1,21 @@
+{
+  "newIssue": "Problema nuevo en {{line}}",
+  "issueBack": "El problema volvió en {{line}}",
+  "issueBackReopened": "El problema volvió en {{line}} (reabierto desde acción a largo plazo)",
+  "station": "Estación",
+  "details": "Detalles",
+  "reportedBy": "Reportó",
+  "timesBack": "Veces que volvió",
+  "photos": "Fotos",
+  "open": "Abrir {{app}}",
+  "telegramRecurring": "Volvió: {{problem}}",
+  "telegramRecurringReopened": "Volvió: {{problem}} (REABIERTO desde acción a largo plazo)",
+  "telegramStation": "Estación: {{station}}",
+  "telegramDetails": "Detalles: {{details}}",
+  "telegramLine": "Línea: {{line}}",
+  "telegramIssue": "Problema: {{issue}}",
+  "telegramReportedBy": "Reportó: {{name}}",
+  "telegramPhotos_one": "Adjuntos: {{count}} foto",
+  "telegramPhotos_other": "Adjuntos: {{count}} fotos",
+  "telegramEmpty": "Notificación recibida"
+}

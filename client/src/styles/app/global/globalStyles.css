@@ -1,0 +1,182 @@
+/* client/src/styles/app/global/globalStyles.css */
+
+/* Base reset */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Borders only where a component draws one (border-style is set so a width alone works) */
+*, *::before, *::after {
+  border-width: 0;
+  border-style: solid;
+  border-color: currentColor;
+}
+
+/* Headings take their size and weight from the component that styles them */
+h1, h2, h3, h4, h5, h6 {
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+/* Images and media sit on their own line and never overflow their box */
+img, svg, video, canvas, audio, iframe, embed, object {
+  display: block;
+  vertical-align: middle;
+}
+
+img, video {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Form placeholders and text areas */
+input::placeholder, textarea::placeholder {
+  color: #9ca3af;
+  opacity: 1;
+}
+
+textarea {
+  resize: vertical;
+}
+
+/* Body defaults */
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.5;
+  color: #212529;
+}
+
+/* The dark theme (styles/app/theme/darkTheme.js: neutral.text.primary and text.hint) */
+:root[data-theme='dark'] body {
+  color: #e7e9ef;
+}
+
+:root[data-theme='dark'] input::placeholder,
+:root[data-theme='dark'] textarea::placeholder {
+  color: #8b92a3;
+}
+
+/* Scroll bars: some browsers keep a white track beside a dark page (thumb, then track:
+   neutral.border.dark on neutral.background.main) */
+:root[data-theme='dark'] {
+  scrollbar-color: #525a6c #0e1016;
+}
+
+/* Charts (Recharts) in the dark theme, all of them at once: grid lines, axes, their numbers
+   and the box that follows the pointer */
+:root[data-theme='dark'] .recharts-cartesian-grid line,
+:root[data-theme='dark'] .recharts-polar-grid line,
+:root[data-theme='dark'] .recharts-polar-grid path {
+  stroke: #2a2f3b;
+}
+
+:root[data-theme='dark'] .recharts-cartesian-axis-line,
+:root[data-theme='dark'] .recharts-cartesian-axis-tick-line {
+  stroke: #525a6c;
+}
+
+:root[data-theme='dark'] .recharts-cartesian-axis-tick-value,
+:root[data-theme='dark'] .recharts-label,
+:root[data-theme='dark'] .recharts-polar-angle-axis-tick-value,
+:root[data-theme='dark'] .recharts-pie-label-text {
+  fill: #a7adbb;
+}
+
+:root[data-theme='dark'] .recharts-default-tooltip {
+  background-color: #232732 !important;
+  border-color: #3a4050 !important;
+  color: #e7e9ef;
+}
+
+:root[data-theme='dark'] .recharts-tooltip-label {
+  color: #e7e9ef;
+}
+
+:root[data-theme='dark'] .recharts-tooltip-cursor {
+  fill: #232732;
+}
+
+/* Code block styling */
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+/* Basic link styling */
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Remove list styles */
+ul, ol {
+  list-style: none;
+}
+
+/* Button reset */
+button {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  font: inherit;
+}
+
+/* Form element resets */
+input, textarea, select {
+  font: inherit;
+}
+
+/* Table reset */
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+/* Utility animations */
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.spin {
+  animation: spin 1s linear infinite;
+}
+
+/* Reduced motion, for the whole app: the help-request and Q badge
+   pulses, the connection line's heartbeat and smooth scrolling all stop when the device
+   asks for less motion. */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Printing a page (the shift report's Print): the menus and buttons stay off the paper */
+@media print {
+  nav,
+  button,
+  [data-no-print] {
+    display: none !important;
+  }
+
+  body {
+    background: #fff !important;
+  }
+}

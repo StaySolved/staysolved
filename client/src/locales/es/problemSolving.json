@@ -1,0 +1,109 @@
+{
+  "page": {
+    "title": "Solución de problemas",
+    "open": "Abrir un registro",
+    "tabs": {
+      "open": "Abiertos",
+      "mine": "Míos",
+      "closed": "Cerrados",
+      "kinds": "Tipos"
+    },
+    "none": "No hay registros aquí",
+    "loadFailed": "No se pudieron leer los registros",
+    "late": "Un paso va tarde",
+    "waiting": "En espera: {{what}}",
+    "calls_one": "{{count}} llamada",
+    "calls_other": "{{count}} llamadas"
+  },
+  "form": {
+    "kind": "Tipo",
+    "title": "De qué se trata",
+    "source": "De dónde vino",
+    "sources": {
+      "floor": "La planta",
+      "customer": "Un cliente",
+      "supplier": "Un proveedor"
+    },
+    "from": "De quién vino (opcional)",
+    "problem": "Problema (opcional)",
+    "line": "Dónde (opcional)",
+    "wholePlant": "Toda la planta",
+    "pick": "Elige uno",
+    "open": "Abrirlo",
+    "cancel": "Cancelar",
+    "failed": "No se pudo abrir"
+  },
+  "record": {
+    "back": "Solución de problemas",
+    "print": "Imprimir el registro",
+    "state": {
+      "open": "Abierto",
+      "closed": "Cerrado"
+    },
+    "owner": "Responsable: {{name}}",
+    "team": "Equipo",
+    "steps": "Pasos",
+    "stepNames": {
+      "contain": "Contenido",
+      "cause": "Causa encontrada",
+      "close": "Cerrado"
+    },
+    "due": "para el {{day}}",
+    "done": "hecho el {{day}}",
+    "late": "tarde",
+    "noDay": "sin día",
+    "calls": "Las llamadas que cubre",
+    "callCause": "cerrada con: {{cause}}",
+    "callOpen": "aún sin arreglar",
+    "noCalls": "Sin llamadas",
+    "containment": "Contención",
+    "containedBy": {
+      "temporary_fix": "Un arreglo temporal",
+      "hold": "Una retención"
+    },
+    "pickContainment": "Apuntar a un arreglo temporal o una retención",
+    "none": "Ninguna",
+    "saidContainment": "Qué hace (opcional)",
+    "cause": "Su causa",
+    "causeSays": "Qué lo causó",
+    "rootCause": "Una de las causas raíz de la planta (opcional)",
+    "causeBeside": "Su causa se guarda aquí, junto a las causas con que se cerraron sus llamadas. No cambia ningún arreglo.",
+    "changed": "Qué se cambió",
+    "changedKinds": {
+      "setting": "Un ajuste",
+      "check": "Un chequeo",
+      "document": "Un documento",
+      "other": "Otra cosa"
+    },
+    "changedSays": "Qué",
+    "addChanged": "Agregar",
+    "removeChanged": "Quitar",
+    "waitingOn": "En espera de una respuesta de fuera (opcional)",
+    "questions": "Sus preguntas",
+    "save": "Guardar",
+    "saved": "Guardado",
+    "failed": "No funcionó",
+    "actions": "Sus acciones",
+    "history": "Qué pasó",
+    "close": "Cerrarlo: el arreglo funcionó",
+    "closeNote": "Cómo sabes que funcionó (opcional)",
+    "closeWhy": "Alguien que no es su responsable lo cierra, una vez dicha su causa y hechas sus acciones.",
+    "closed": "Cerrado por {{name}}, {{when}}",
+    "cameBack_zero": "El problema no ha vuelto desde que se cerró.",
+    "cameBack_one": "El problema volvió {{count}} vez desde que se cerró.",
+    "cameBack_other": "El problema volvió {{count}} veces desde que se cerró.",
+    "reopened_one": "Se abrió de nuevo {{count}} vez después de volver.",
+    "reopened_other": "Se abrió de nuevo {{count}} veces después de volver.",
+    "notFound": "No se encontró este registro"
+  },
+  "offer": {
+    "says": "Este problema tuvo {{count}} llamadas aquí en {{days}} días.",
+    "open": "Abrir un registro de solución de problemas",
+    "opened": "Solución de problemas: {{number}}"
+  },
+  "kinds": {
+    "days": "Días para: {{step}}",
+    "questions": "Sus propias preguntas, hechas en cada registro de este tipo",
+    "about": "Cuántos días tiene cada paso (0: sin día) y las preguntas de cada tipo. Un registro toma sus días cuando se abre. Los tipos se agregan y renombran en Configuración de planta, Listas."
+  }
+}

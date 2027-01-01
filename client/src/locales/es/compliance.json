@@ -1,0 +1,369 @@
+{
+  "retention": {
+    "total": "Políticas",
+    "healthy": "Nada pasado de su tiempo",
+    "approaching": "Cerca de su tiempo (6 meses)",
+    "past": "Registros pasados de su tiempo",
+    "score": "Políticas sin nada pasado ni cerca de su tiempo",
+    "add": "Agregar cuánto tiempo se guarda un tipo de registro",
+    "kind": "Tipo de registro",
+    "allHave": "Todos los tipos ya tienen una política",
+    "years": "Guardar por (años)",
+    "basisOptional": "Por qué se guarda ese tiempo (opcional)",
+    "keptYears": "Se guarda por",
+    "basis": "Por qué se guarda ese tiempo",
+    "records": "Registros",
+    "oldest": "Registro más antiguo",
+    "lastReviewed": "Última revisión",
+    "none": "Ningún tipo de registro tiene un tiempo fijo aún. Agrega uno por cada tipo que tu planta debe guardar por un tiempo fijo.",
+    "yearsOf_one": "{{count}} año",
+    "yearsOf_other": "{{count}} años",
+    "statuses": {
+      "healthy": "Nada pasado de su tiempo",
+      "approaching_expiry": "Cerca de su tiempo",
+      "past_retention": "Pasado de su tiempo",
+      "unknown": "No se sabe"
+    },
+    "never": "Nunca",
+    "edit": "Cambiar cuánto tiempo se guarda",
+    "markReviewed": "Marcar como revisada",
+    "signTitle": "Firmar el cambio",
+    "signSays": "Firma este cambio a cuánto tiempo se guardan los registros. Quién firmó, cuándo y por qué se guardan en el registro de auditoría.",
+    "reviewed": "Marcada como revisada",
+    "reviewFailed": "No se pudo marcar como revisada",
+    "updated": "Guardado: cuánto tiempo se guarda",
+    "kindsFailed": "No se pudieron leer los tipos de registro",
+    "pickFirst": "Elige un tipo de registro y cuántos años guardarlo",
+    "added": "Agregado: cuánto tiempo se guarda",
+    "saveFailed": "No se pudo guardar"
+  },
+  "common": {
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "status": "Estado",
+    "actions": "Acciones",
+    "name": "Nombre",
+    "email": "Correo"
+  },
+  "encryption": {
+    "title": "Cifrado, según lo informa el servidor",
+    "about": "Solo lo que la aplicación puede ver por sí misma. \"No se sabe\" significa que no puede verlo: pregunta a quien cuida el servidor, sus discos y el proxy HTTPS que tiene delante. \"No detectado\" significa que esta página llegó a la aplicación por http sin cifrar, o a través de un proxy en el que no se le indicó confiar.",
+    "database": "Base de datos",
+    "atRest": "Cifrado donde se guarda",
+    "on": "Activo",
+    "notKnown": "No se sabe",
+    "tls": "Conexión cifrada",
+    "notSeen": "No detectado",
+    "files": "Almacenamiento de archivos",
+    "provider": "Dónde se guardan los archivos",
+    "transport": "Entre el navegador y el servidor",
+    "off": "Inactivo",
+    "minTls": "Versión mínima de TLS",
+    "application": "La aplicación",
+    "signedTokens": "Tokens de sesión firmados",
+    "hashing": "Cómo se guardan las contraseñas",
+    "twoFactor": "Inicio de sesión de dos pasos disponible",
+    "yes": "Sí"
+  },
+  "access": {
+    "role": "Rol",
+    "twoFactor": "Dos pasos",
+    "lastSignIn": "Último inicio de sesión",
+    "passwordExpires": "La contraseña vence",
+    "none": "No se encontró a nadie",
+    "noRole": "Sin rol"
+  },
+  "signIns": {
+    "when": "Cuándo",
+    "what": "Qué",
+    "who": "Quién",
+    "ip": "Dirección IP",
+    "details": "Detalles",
+    "none": "Aún no hay inicios de sesión",
+    "actions": {
+      "LOGIN": "Inició sesión",
+      "LOGOUT": "Cerró sesión",
+      "LOGIN_FAILED": "Falló el inicio de sesión",
+      "ACCOUNT_LOCK": "Cuenta bloqueada",
+      "ACCOUNT_UNLOCK": "Cuenta desbloqueada",
+      "PASSWORD_EXPIRED": "Contraseña vencida"
+    },
+    "signInNumber": "Inicio de sesión {{number}}",
+    "attemptNumber": "Intento {{number}}"
+  },
+  "passwords": {
+    "statuses": {
+      "expired": "Vencida",
+      "expiring_soon": "Vence pronto",
+      "must_change": "Debe cambiarse",
+      "no_expiry_set": "Nunca vence",
+      "ok": "Vigente",
+      "expiring": "Vence más adelante"
+    },
+    "daysLeft": "Días restantes",
+    "lastChanged": "Último cambio",
+    "none": "Ninguna contraseña necesita atención"
+  },
+  "security": {
+    "types": {
+      "FAILED_LOGIN": "Falló un inicio de sesión",
+      "ACCOUNT_LOCKED": "Se bloqueó una cuenta",
+      "ACCOUNT_UNLOCKED": "Se desbloqueó una cuenta",
+      "BRUTE_FORCE_DETECTED": "Muchos inicios de sesión fallidos",
+      "ACCESS_DENIED": "Se rechazó una solicitud",
+      "PERMISSION_ESCALATION_ATTEMPT": "Alguien intentó darse más permisos",
+      "FAILED_ELECTRONIC_SIGNATURE": "Falló una firma",
+      "RATE_LIMIT_EXCEEDED": "Demasiadas solicitudes",
+      "SUSPICIOUS_REQUEST": "Una solicitud sospechosa",
+      "CONFIGURATION_CHANGE": "Cambió un ajuste",
+      "DATA_EXPORT": "Se exportaron registros",
+      "ROLE_CREATED": "Se creó un rol",
+      "ROLE_UPDATED": "Se cambió un rol",
+      "ROLE_DELETED": "Se quitó un rol",
+      "ROLE_ASSIGNED": "Se asignó un rol",
+      "ROLE_REMOVED": "Se retiró un rol",
+      "USER_CREATED": "Se agregó a una persona",
+      "USER_DEACTIVATED": "Se desactivó a una persona",
+      "USER_TERMINATED": "Se quitó a una persona",
+      "PASSWORD_CHANGED": "Se cambió una contraseña",
+      "PASSWORD_ADMIN_RESET": "Se restableció una contraseña",
+      "TWO_FACTOR_ENABLED": "Se activó el inicio de dos pasos",
+      "TWO_FACTOR_DISABLED": "Se desactivó el inicio de dos pasos",
+      "TWO_FACTOR_ADMIN_RESET": "Se restableció el inicio de dos pasos",
+      "ACCESS_REVIEW_INITIATED": "Comenzó una revisión de acceso",
+      "ACCESS_REVOCATION": "Se retiró un acceso",
+      "SUPER_ADMIN_ACTION": "Un administrador actuó"
+    },
+    "total": "Eventos",
+    "severities": {
+      "critical": "Crítico",
+      "warning": "Advertencia",
+      "info": "Información"
+    },
+    "open": "Sin reconocer",
+    "acknowledgedState": "Reconocido",
+    "last24": "En las últimas 24 horas",
+    "type": "Tipo de evento",
+    "allTypes": "Todos los tipos",
+    "severity": "Gravedad",
+    "all": "Todos",
+    "filter": "Filtrar",
+    "export": "Descargar como hoja de cálculo",
+    "description": "Qué pasó",
+    "none": "No hay eventos de seguridad",
+    "notes": "Qué se hizo (opcional)",
+    "acknowledge": "Reconocer",
+    "acknowledged": "Evento de seguridad reconocido",
+    "acknowledgeFailed": "No se pudo reconocer el evento",
+    "exported": "Eventos de seguridad exportados",
+    "exportFailed": "No se pudo exportar"
+  },
+  "labels": {
+    "levels": {
+      "public": "Público",
+      "internal": "Interno",
+      "confidential": "Confidencial",
+      "strictly_confidential": "Estrictamente confidencial"
+    },
+    "kinds": {
+      "Product": "Productos",
+      "Tooling": "Herramental",
+      "AssetDocument": "Documentos",
+      "SetupSheet": "Hojas de ajuste",
+      "Asset": "El árbol de la planta",
+      "PLCSignal": "Señales del PLC"
+    },
+    "total": "Total",
+    "none": "Ningún registro tiene etiqueta aún. Una etiqueta dice qué tan sensible es un registro; lo marca y no bloquea nada.",
+    "manage": "Cambiar etiquetas",
+    "back": "Atrás",
+    "label": "Etiqueta",
+    "allLevels": "Todas las etiquetas",
+    "search": "Buscar",
+    "searchName": "Buscar por nombre",
+    "selected_one": "{{count}} elegido",
+    "selected_other": "{{count}} elegidos",
+    "setLabel": "Darles la etiqueta...",
+    "apply": "Dar esta etiqueta a los elegidos",
+    "clear": "Limpiar",
+    "by": "Etiquetado por",
+    "at": "Etiquetado el",
+    "noRecords": "No hay registros",
+    "change": "Cambiar la etiqueta...",
+    "loadFailed": "No se pudieron leer los registros",
+    "changed": "Etiqueta cambiada a {{label}}",
+    "changeFailed": "No se pudo cambiar la etiqueta",
+    "pickFirst": "Elige los registros y una etiqueta",
+    "bulkFailed": "No se pudieron cambiar las etiquetas"
+  },
+  "reviews": {
+    "statuses": {
+      "pending": "Sin empezar",
+      "in_progress": "Decidida, por firmar",
+      "completed": "Firmada"
+    },
+    "overdue": "Pasadas de su fecha",
+    "total": "Filas",
+    "start": "Iniciar una revisión de acceso",
+    "period": "Qué cubre",
+    "periodExample": "p. ej. T1 2026",
+    "due": "Fecha límite",
+    "create": "Iniciarla",
+    "list": "Qué se revisa",
+    "what": "Quién o qué",
+    "periodShort": "Revisión",
+    "holds": "Rol, o actúa como, o dónde",
+    "permissions": "Permisos",
+    "decision": "Decisión",
+    "none": "Aún no hay revisiones de acceso. Inicia una para revisar a cada persona, token y tableta.",
+    "token": "Token: {{name}} ({{kind}})",
+    "tokenKinds": {
+      "connector": "conector de Claude",
+      "api": "los números hacia fuera",
+      "display": "enlace de pantalla mural"
+    },
+    "tablet": "Tableta: {{name}}",
+    "noSignIn": "sin inicio de sesión",
+    "display": "pantalla mural",
+    "actsAs": "Actúa como {{name}}",
+    "decisions": {
+      "pending": "Sin decidir",
+      "approved": "Mantener",
+      "reduce": "Reducir",
+      "revoke": "Retirar"
+    },
+    "notes": "Notas (opcional)",
+    "keepIt": "Mantener este acceso",
+    "reduceIt": "Reducir lo que tiene",
+    "revokeIt": "Retirar este acceso al firmar",
+    "review": "Revisar",
+    "signToFinish": "Firmar para terminar",
+    "sign": "Firmar",
+    "signedBy": "Firmada por {{name}}",
+    "signedDone": "Firmada",
+    "dormant": "Sin iniciar sesión hace mucho ({{count}})",
+    "wide": "Con muchos permisos ({{count}})",
+    "moreRoles": "Más roles",
+    "administrator": "Administrador",
+    "no": "No",
+    "signTitle": "Firmar la revisión",
+    "signSays": "Firma esta decisión para terminarla. Una decisión de retirar el acceso lo retira ahora. Quién firmó, cuándo y por qué se guardan en el registro de auditoría.",
+    "decided": "Decisión registrada: {{decision}}",
+    "decideFailed": "No se pudo guardar la decisión",
+    "signed": "Revisión firmada y completada",
+    "signFailed": "No se pudo firmar la revisión",
+    "needPeriod": "Dale a la revisión un periodo y una fecha límite",
+    "started": "Revisión de acceso iniciada",
+    "startFailed": "No se pudo iniciar la revisión"
+  },
+  "page": {
+    "title": "Seguridad y registros",
+    "tabs": {
+      "access": "Quién tiene acceso",
+      "passwords": "Contraseñas",
+      "signIns": "Inicios de sesión",
+      "retention": "Cuánto se guardan los registros",
+      "security": "Eventos de seguridad",
+      "labels": "Etiquetas",
+      "reviews": "Revisiones de acceso",
+      "rules": "Las normas que nombra",
+      "incidents": "Incidentes"
+    }
+  },
+  "errors": {
+    "loadAccess": "No se pudo leer quién tiene acceso",
+    "loadPasswords": "No se pudo leer el estado de las contraseñas",
+    "loadSignIns": "No se pudo leer el historial de inicios de sesión",
+    "loadReviews": "No se pudieron leer las revisiones de acceso",
+    "loadSecurity": "No se pudieron leer los eventos de seguridad",
+    "loadRetention": "No se pudo leer cuánto tiempo se guardan los registros",
+    "loadLabels": "No se pudieron leer las etiquetas"
+  },
+  "rules": {
+    "intro": "La aplicación usa las palabras de estas normas. No hace que una planta cumpla ninguna: para cada una, aquí está lo que hace la aplicación y lo que tu planta todavía debe hacer por su cuenta.",
+    "appDoes": "Lo que hace la aplicación",
+    "plantDoes": "Lo que tu planta todavía debe hacer",
+    "part11": {
+      "name": "21 CFR Parte 11",
+      "what": "La norma de la FDA de Estados Unidos sobre registros y firmas electrónicos.",
+      "app": [
+        "Lleva un registro de auditoría de quién cambió qué y cuándo. La aplicación nunca cambia una entrada, y solo borra una cuando tiene más años de los que tu planta misma fijó (ninguno de forma predeterminada: se guardan todas); el registro anota entonces cuántas se borraron.",
+        "Pide la contraseña de la persona, y su segundo paso donde lo tenga, para firmar las acciones que tu planta elige, y guarda quién firmó, cuándo y por qué.",
+        "Cierra la sesión de una persona tras el tiempo inactivo que fija tu planta, y hace que las contraseñas venzan y que las cuentas se bloqueen tras intentos fallidos, según las reglas de tu planta.",
+        "Puede exigir el inicio de sesión de dos pasos por rol o por persona.",
+        "Guarda el historial de inicios de sesión."
+      ],
+      "plant": [
+        "Validar el sistema para cómo lo usan, y guardar los papeles.",
+        "Escribir los procedimientos y capacitar a la gente en ellos.",
+        "Decidir qué registros cubre la norma y qué acciones deben firmarse.",
+        "Controlar quién tiene el servidor y su base de datos: quien tiene la base de datos puede cambiar cualquier registro, también el de auditoría.",
+        "Hacer respaldos y probar que se pueden restaurar."
+      ]
+    },
+    "tisax": {
+      "name": "TISAX",
+      "what": "La evaluación de seguridad de la información de la industria automotriz (el VDA ISA).",
+      "app": [
+        "Permite que un registro lleve una etiqueta de qué tan sensible es. Una etiqueta marca un registro; no bloquea nada.",
+        "Revisa el acceso: cada persona, token y tableta, mantenido o retirado, y firmado. Una decisión firmada de retirarlo lo retira.",
+        "Registra eventos de seguridad: inicios de sesión fallidos, solicitudes rechazadas, cambios de roles y contraseñas.",
+        "Dice lo que el servidor informa de su cifrado."
+      ],
+      "plant": [
+        "La evaluación misma, con un proveedor de auditoría, y la gestión de seguridad de la información que pide.",
+        "Decidir quién puede leer los registros etiquetados: las etiquetas no detienen a nadie.",
+        "La red, el cuarto del servidor y su cifrado, y las computadoras que usa la gente."
+      ]
+    },
+    "iatf": {
+      "name": "IATF 16949",
+      "what": "La norma de la industria automotriz para la gestión de la calidad.",
+      "app": [
+        "Guarda cada tipo de registro el tiempo que fija tu planta, luego lo archiva y lo marca como borrado. Hasta que se le diga otra cosa al servidor, esto corre como una prueba que no borra nada.",
+        "Guarda el registro completo de una retención: qué se retuvo, dónde, qué pasó con ello y quién decidió.",
+        "Donde tu planta lo pide, otra persona aprueba una nueva revisión de un documento antes de que esté en uso, y la gente dice que leyó la versión en uso."
+      ],
+      "plant": [
+        "Su sistema de gestión de la calidad, sus auditorías y los requisitos propios de sus clientes.",
+        "Fijar cuánto tiempo se guarda cada tipo de registro, a partir de esos requisitos.",
+        "Los planes de control, la aprobación de partes y lo demás que pide la norma: la aplicación no los tiene."
+      ]
+    }
+  },
+  "incidents": {
+    "about": "La aplicación abre un incidente a partir de un evento de seguridad crítico. Reconócelo, di qué lo causó y qué se hizo, y luego ciérralo.",
+    "loadFailed": "No se pudieron leer los incidentes",
+    "saved": "Guardado",
+    "failed": "No funcionó",
+    "number": "Número",
+    "what": "Qué",
+    "priority": "Prioridad",
+    "opened": "Abierto",
+    "none": "No hay incidentes de seguridad",
+    "cause": "Causa: {{cause}}",
+    "late": "Pasado de su tiempo de respuesta",
+    "acknowledge": "Reconocer",
+    "resolve": "Decir cómo se resolvió",
+    "close": "Cerrarlo",
+    "rootCause": "Qué lo causó",
+    "steps": "Qué se hizo (una línea cada cosa)",
+    "preventive": "Qué evita que vuelva a pasar (opcional)",
+    "closureNotes": "Notas al cerrar (opcional)",
+    "count_one": "{{count}} incidente",
+    "count_other": "{{count}} incidentes",
+    "statuses": {
+      "open": "Abierto",
+      "acknowledged": "Reconocido",
+      "investigating": "En revisión",
+      "resolved": "Resuelto",
+      "closed": "Cerrado"
+    },
+    "priorities": {
+      "critical": "Crítico",
+      "high": "Alto",
+      "medium": "Medio",
+      "low": "Bajo"
+    }
+  }
+}

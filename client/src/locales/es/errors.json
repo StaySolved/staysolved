@@ -1,0 +1,48 @@
+{
+  "UNKNOWN": "Algo salió mal. Inténtalo de nuevo.",
+  "NETWORK_ERROR": "No se puede conectar con el servidor. Revisa la conexión e inténtalo de nuevo.",
+  "SERVER_ERROR": "Algo salió mal en el servidor. Inténtalo de nuevo.",
+  "INVALID_CREDENTIALS": "Correo o contraseña incorrectos",
+  "ACCOUNT_LOCKED": "Tu cuenta está bloqueada por ahora. Inténtalo más tarde o habla con tu administrador.",
+  "ACCOUNT_LOCKED_ATTEMPTS": "Tu cuenta se bloqueó por demasiados intentos fallidos. Inténtalo más tarde o restablece tu contraseña.",
+  "ACCOUNT_NOT_VERIFIED": "Tu cuenta todavía no está verificada. Habla con tu administrador.",
+  "ACCOUNT_DEACTIVATED": "Tu cuenta está desactivada. Habla con tu administrador.",
+  "NO_ROLE_ASSIGNED": "Tu cuenta todavía no tiene un rol. Habla con tu administrador.",
+  "RATE_LIMIT_EXCEEDED": "Demasiados intentos. Espera un momento e inténtalo de nuevo.",
+  "TOKEN_EXPIRED": "Tu sesión terminó. Vuelve a iniciar sesión.",
+  "AUTH_ERROR": "Vuelve a iniciar sesión para continuar.",
+  "FORBIDDEN": "No tienes acceso a esto.",
+  "MODULE_DISABLED": "Esta parte de la aplicación está desactivada en tu planta.",
+  "ISSUE_NOT_FOUND": "Ese problema ya no existe.",
+  "LINE_NOT_FOUND": "Esa máquina ya no existe.",
+  "DEMO_LOCKED": {
+    "viewOnly": "Solo lectura en la demostración. Reporta un problema, resuélvelo o haz un cambio para probar la aplicación.",
+    "history": "El historial de la planta demo es de solo lectura",
+    "uploads": "Las fotos están desactivadas en la demo"
+  },
+  "CONFLICT": {
+    "STALE_VERSION": "Alguien más acaba de cambiar esto. Ciérralo y ábrelo de nuevo para ver su cambio, y vuelve a intentarlo.",
+    "ALREADY_RESOLVED": "Este problema ya está resuelto. Ciérralo y ábrelo de nuevo para ver cómo se resolvió.",
+    "RESOLVED_STAYS": "Un problema resuelto se queda resuelto. Si regresó, repórtalo de nuevo.",
+    "RETIRE_HAS_OPEN_ISSUES": "Tiene un problema que no está cerrado. Ciérralo primero y luego retira.",
+    "BRING_BACK_ABOVE_FIRST": "Está debajo de algo retirado. Trae eso de vuelta.",
+    "RETIRE_NOT_THIS": "El herramental y los productos no se retiran desde el árbol.",
+    "LINE_RETIRED": "Está retirada: ya no se reporta nada nuevo en ella.",
+    "TYPE_ROLE_IN_USE": "Hay cosas en el árbol de este tipo, así que lo que es no cambia. Crea un tipo nuevo con lo que quieres.",
+    "RUN_NOT_OPEN": "Esta corrida ya no está abierta. Cierra la ventana y ábrela de nuevo.",
+    "RUN_NOT_PLANNED": "Esa corrida ya no está planeada: ya se inició o se quitó.",
+    "RUN_NOT_STARTED": "Una corrida planeada se cambia planeándola de nuevo.",
+    "RUN_OVERLAPS": "Esas horas se meten en otra corrida de esta línea.",
+    "RUN_JUST_STARTED": "Alguien acaba de iniciar una corrida en esta línea. Cierra su ventana y ábrela de nuevo.",
+    "CHANGEOVER_NOT_IN_PROGRESS": "Solo se abandona un cambio que está en curso. Uno que no ha empezado se cancela.",
+    "RUN_NEEDS_TRIAL": "Algo de esto todavía está en introducción: corre como corrida de prueba.",
+    "RUN_STILL_OPEN": "Si fue una corrida de prueba se corrige cuando la corrida ya terminó."
+  },
+  "OPTION_IN_USE": {
+    "issues": "Se usa en problemas ya registrados, así que no se puede eliminar: su historial necesita el nombre. Se puede desactivar."
+  },
+  "LINE_HAS_HISTORY": "Se reportaron problemas aquí, así que no se puede eliminar: el historial necesita su nombre. Retíralo en su lugar.",
+  "BEYOND_YOUR_PERMISSIONS": "Eso va más allá de lo que tienes: la persona o el rol tiene permisos que tú no tienes. Solo puede hacerlo quien los tenga.",
+  "AI_MODEL_UNAVAILABLE": "El modelo de IA elegido ya no está disponible. Un administrador puede elegir otro en la configuración de IA.",
+  "AUDIT_LOG_UNAVAILABLE": "Esto necesita su registro en el registro de auditoría, y ahora mismo no se pudo escribir. No se cambió nada: inténtalo de nuevo en un momento y avisa a tu administrador si sigue pasando."
+}

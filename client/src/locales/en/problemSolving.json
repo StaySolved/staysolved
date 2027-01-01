@@ -1,0 +1,109 @@
+{
+  "page": {
+    "title": "Problem solving",
+    "open": "Open a record",
+    "tabs": {
+      "open": "Open",
+      "mine": "Mine",
+      "closed": "Closed",
+      "kinds": "Kinds"
+    },
+    "none": "No records here",
+    "loadFailed": "The records could not be read",
+    "late": "A step is late",
+    "waiting": "Waiting: {{what}}",
+    "calls_one": "{{count}} call",
+    "calls_other": "{{count}} calls"
+  },
+  "form": {
+    "kind": "Kind",
+    "title": "What it is about",
+    "source": "Where it came from",
+    "sources": {
+      "floor": "The floor",
+      "customer": "A customer",
+      "supplier": "A supplier"
+    },
+    "from": "Who it came from (optional)",
+    "problem": "Problem (optional)",
+    "line": "Where (optional)",
+    "wholePlant": "The whole plant",
+    "pick": "Pick one",
+    "open": "Open it",
+    "cancel": "Cancel",
+    "failed": "That could not be opened"
+  },
+  "record": {
+    "back": "Problem solving",
+    "print": "Print the record",
+    "state": {
+      "open": "Open",
+      "closed": "Closed"
+    },
+    "owner": "Owner: {{name}}",
+    "team": "Team",
+    "steps": "Steps",
+    "stepNames": {
+      "contain": "Contained",
+      "cause": "Cause found",
+      "close": "Closed"
+    },
+    "due": "due {{day}}",
+    "done": "done {{day}}",
+    "late": "late",
+    "noDay": "no day",
+    "calls": "The calls it covers",
+    "callCause": "closed with: {{cause}}",
+    "callOpen": "not fixed yet",
+    "noCalls": "No calls",
+    "containment": "Containment",
+    "containedBy": {
+      "temporary_fix": "A temporary fix",
+      "hold": "A hold"
+    },
+    "pickContainment": "Point at a temporary fix or a hold",
+    "none": "None",
+    "saidContainment": "What it does (optional)",
+    "cause": "Its cause",
+    "causeSays": "What caused it",
+    "rootCause": "One of the plant's root causes (optional)",
+    "causeBeside": "Its cause is kept here, beside the causes its calls were closed with. It changes no fix.",
+    "changed": "What was changed",
+    "changedKinds": {
+      "setting": "A setting",
+      "check": "A check",
+      "document": "A document",
+      "other": "Something else"
+    },
+    "changedSays": "What",
+    "addChanged": "Add",
+    "removeChanged": "Remove",
+    "waitingOn": "Waiting on an answer from outside (optional)",
+    "questions": "Its questions",
+    "save": "Save",
+    "saved": "Saved",
+    "failed": "That did not work",
+    "actions": "Its actions",
+    "history": "What happened",
+    "close": "Close it: the fix held",
+    "closeNote": "How you know it held (optional)",
+    "closeWhy": "Someone other than its owner closes it, once its cause is said and its actions are done.",
+    "closed": "Closed by {{name}}, {{when}}",
+    "cameBack_zero": "The problem has not come back since it closed.",
+    "cameBack_one": "The problem came back {{count}} time since it closed.",
+    "cameBack_other": "The problem came back {{count}} times since it closed.",
+    "reopened_one": "Opened again {{count}} time after it came back.",
+    "reopened_other": "Opened again {{count}} times after it came back.",
+    "notFound": "This record was not found"
+  },
+  "offer": {
+    "says": "This problem has had {{count}} calls here in {{days}} days.",
+    "open": "Open a problem-solving record",
+    "opened": "Problem solving: {{number}}"
+  },
+  "kinds": {
+    "days": "Days to: {{step}}",
+    "questions": "Its own questions, asked on each record of this kind",
+    "about": "How many days each step has (0: no day), and the questions each kind asks. A record takes its days when it is opened. Kinds are added and renamed in Plant Settings, Lists."
+  }
+}

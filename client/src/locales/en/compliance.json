@@ -1,0 +1,369 @@
+{
+  "retention": {
+    "total": "Policies",
+    "healthy": "Nothing past its time",
+    "approaching": "Near its time (6 months)",
+    "past": "Records past their time",
+    "score": "Policies with nothing past or near its time",
+    "add": "Add how long a kind of record is kept",
+    "kind": "Kind of record",
+    "allHave": "Every kind already has a policy",
+    "years": "Keep for (years)",
+    "basisOptional": "Why it is kept that long (optional)",
+    "keptYears": "Kept for",
+    "basis": "Why it is kept that long",
+    "records": "Records",
+    "oldest": "Oldest record",
+    "lastReviewed": "Last reviewed",
+    "none": "No kind of record has a set time yet. Add one for each kind your plant must keep for a set time.",
+    "yearsOf_one": "{{count}} year",
+    "yearsOf_other": "{{count}} years",
+    "statuses": {
+      "healthy": "Nothing past its time",
+      "approaching_expiry": "Near its time",
+      "past_retention": "Past its time",
+      "unknown": "Not known"
+    },
+    "never": "Never",
+    "edit": "Change how long it is kept",
+    "markReviewed": "Mark as reviewed",
+    "signTitle": "Sign the change",
+    "signSays": "Sign this change to how long records are kept. Who signed, when and why are kept in the audit log.",
+    "reviewed": "Marked as reviewed",
+    "reviewFailed": "It could not be marked as reviewed",
+    "updated": "Saved: how long it is kept",
+    "kindsFailed": "The kinds of record could not be read",
+    "pickFirst": "Pick a kind of record and how many years to keep it",
+    "added": "Added: how long it is kept",
+    "saveFailed": "That could not be saved"
+  },
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "status": "Status",
+    "actions": "Actions",
+    "name": "Name",
+    "email": "Email"
+  },
+  "encryption": {
+    "title": "Encryption, as the server reports it",
+    "about": "Only what the app can see for itself. \"Not known\" means it can't see it: ask whoever looks after the server, its disks and the HTTPS proxy in front of it. \"Not seen\" means this page reached the app over plain http, or through a proxy the app was not told to trust.",
+    "database": "Database",
+    "atRest": "Encrypted where it is stored",
+    "on": "On",
+    "notKnown": "Not known",
+    "tls": "Encrypted connection",
+    "notSeen": "Not seen",
+    "files": "File storage",
+    "provider": "Where files are kept",
+    "transport": "Between the browser and the server",
+    "off": "Off",
+    "minTls": "Lowest TLS version",
+    "application": "The app",
+    "signedTokens": "Signed sign-in tokens",
+    "hashing": "How passwords are kept",
+    "twoFactor": "Two-factor sign-in offered",
+    "yes": "Yes"
+  },
+  "access": {
+    "role": "Role",
+    "twoFactor": "Two-factor",
+    "lastSignIn": "Last signed in",
+    "passwordExpires": "Password expires",
+    "none": "No one found",
+    "noRole": "No role"
+  },
+  "signIns": {
+    "when": "When",
+    "what": "What",
+    "who": "Who",
+    "ip": "IP address",
+    "details": "Details",
+    "none": "No sign-ins yet",
+    "actions": {
+      "LOGIN": "Signed in",
+      "LOGOUT": "Signed out",
+      "LOGIN_FAILED": "Sign-in failed",
+      "ACCOUNT_LOCK": "Account locked",
+      "ACCOUNT_UNLOCK": "Account unlocked",
+      "PASSWORD_EXPIRED": "Password expired"
+    },
+    "signInNumber": "Sign-in {{number}}",
+    "attemptNumber": "Try {{number}}"
+  },
+  "passwords": {
+    "statuses": {
+      "expired": "Expired",
+      "expiring_soon": "Expires soon",
+      "must_change": "Must be changed",
+      "no_expiry_set": "Never expires",
+      "ok": "In date",
+      "expiring": "Expires later"
+    },
+    "daysLeft": "Days left",
+    "lastChanged": "Last changed",
+    "none": "No password needs attention"
+  },
+  "security": {
+    "types": {
+      "FAILED_LOGIN": "A sign-in failed",
+      "ACCOUNT_LOCKED": "An account was locked",
+      "ACCOUNT_UNLOCKED": "An account was unlocked",
+      "BRUTE_FORCE_DETECTED": "Many failed sign-ins",
+      "ACCESS_DENIED": "A request was refused",
+      "PERMISSION_ESCALATION_ATTEMPT": "Someone tried to give themselves more",
+      "FAILED_ELECTRONIC_SIGNATURE": "A signature failed",
+      "RATE_LIMIT_EXCEEDED": "Too many requests",
+      "SUSPICIOUS_REQUEST": "A suspicious request",
+      "CONFIGURATION_CHANGE": "A setting changed",
+      "DATA_EXPORT": "Records were exported",
+      "ROLE_CREATED": "A role was made",
+      "ROLE_UPDATED": "A role was changed",
+      "ROLE_DELETED": "A role was removed",
+      "ROLE_ASSIGNED": "A role was given",
+      "ROLE_REMOVED": "A role was taken away",
+      "USER_CREATED": "A person was added",
+      "USER_DEACTIVATED": "A person was switched off",
+      "USER_TERMINATED": "A person was removed",
+      "PASSWORD_CHANGED": "A password was changed",
+      "PASSWORD_ADMIN_RESET": "A password was reset",
+      "TWO_FACTOR_ENABLED": "Two-factor switched on",
+      "TWO_FACTOR_DISABLED": "Two-factor switched off",
+      "TWO_FACTOR_ADMIN_RESET": "Two-factor reset",
+      "ACCESS_REVIEW_INITIATED": "An access review began",
+      "ACCESS_REVOCATION": "Access was taken away",
+      "SUPER_ADMIN_ACTION": "An administrator acted"
+    },
+    "total": "Events",
+    "severities": {
+      "critical": "Critical",
+      "warning": "Warning",
+      "info": "Information"
+    },
+    "open": "Not acknowledged",
+    "acknowledgedState": "Acknowledged",
+    "last24": "In the last 24 hours",
+    "type": "Kind of event",
+    "allTypes": "Every kind",
+    "severity": "Severity",
+    "all": "All",
+    "filter": "Filter",
+    "export": "Download as a spreadsheet",
+    "description": "What happened",
+    "none": "No security events",
+    "notes": "What was done (optional)",
+    "acknowledge": "Acknowledge",
+    "acknowledged": "Security event acknowledged",
+    "acknowledgeFailed": "The event could not be acknowledged",
+    "exported": "Security events exported",
+    "exportFailed": "The export failed"
+  },
+  "labels": {
+    "levels": {
+      "public": "Public",
+      "internal": "Internal",
+      "confidential": "Confidential",
+      "strictly_confidential": "Strictly confidential"
+    },
+    "kinds": {
+      "Product": "Products",
+      "Tooling": "Tooling",
+      "AssetDocument": "Documents",
+      "SetupSheet": "Setup sheets",
+      "Asset": "The plant's tree",
+      "PLCSignal": "PLC signals"
+    },
+    "total": "Total",
+    "none": "No record has a label yet. A label says how sensitive a record is; it marks the record and blocks nothing.",
+    "manage": "Change labels",
+    "back": "Back",
+    "label": "Label",
+    "allLevels": "Every label",
+    "search": "Search",
+    "searchName": "Search by name",
+    "selected_one": "{{count}} picked",
+    "selected_other": "{{count}} picked",
+    "setLabel": "Give them the label...",
+    "apply": "Give the picked ones this label",
+    "clear": "Clear",
+    "by": "Labelled by",
+    "at": "Labelled on",
+    "noRecords": "No records",
+    "change": "Change the label...",
+    "loadFailed": "The records could not be read",
+    "changed": "Label changed to {{label}}",
+    "changeFailed": "The label could not be changed",
+    "pickFirst": "Pick the records and a label",
+    "bulkFailed": "The labels could not be changed"
+  },
+  "reviews": {
+    "statuses": {
+      "pending": "Not started",
+      "in_progress": "Decided, to sign",
+      "completed": "Signed"
+    },
+    "overdue": "Past their due day",
+    "total": "Rows",
+    "start": "Start an access review",
+    "period": "What it covers",
+    "periodExample": "e.g. Q1 2026",
+    "due": "Due",
+    "create": "Start it",
+    "list": "What is reviewed",
+    "what": "Who or what",
+    "periodShort": "Review",
+    "holds": "Role, or acts as, or where",
+    "permissions": "Permissions",
+    "decision": "Decision",
+    "none": "No access review yet. Start one to review each person, token and tablet.",
+    "token": "Token: {{name}} ({{kind}})",
+    "tokenKinds": {
+      "connector": "Claude connector",
+      "api": "the numbers out",
+      "display": "wall display link"
+    },
+    "tablet": "Tablet: {{name}}",
+    "noSignIn": "no sign-in",
+    "display": "wall display",
+    "actsAs": "Acts as {{name}}",
+    "decisions": {
+      "pending": "Not decided",
+      "approved": "Keep",
+      "reduce": "Reduce",
+      "revoke": "Take away"
+    },
+    "notes": "Notes (optional)",
+    "keepIt": "Keep this access",
+    "reduceIt": "Reduce what it holds",
+    "revokeIt": "Take this access away when signed",
+    "review": "Review",
+    "signToFinish": "Sign to finish",
+    "sign": "Sign",
+    "signedBy": "Signed by {{name}}",
+    "signedDone": "Signed",
+    "dormant": "Not signed in for a long time ({{count}})",
+    "wide": "Holding many permissions ({{count}})",
+    "moreRoles": "More roles",
+    "administrator": "Administrator",
+    "no": "No",
+    "signTitle": "Sign the review",
+    "signSays": "Sign this decision to finish it. A decision to take access away takes it away now. Who signed, when and why are kept in the audit log.",
+    "decided": "Decision recorded: {{decision}}",
+    "decideFailed": "The decision could not be saved",
+    "signed": "Review signed and completed",
+    "signFailed": "The review could not be signed",
+    "needPeriod": "Give the review a period and a due date",
+    "started": "Access review started",
+    "startFailed": "The review could not be started"
+  },
+  "page": {
+    "title": "Security and records",
+    "tabs": {
+      "access": "Who has access",
+      "passwords": "Passwords",
+      "signIns": "Sign-ins",
+      "retention": "How long records are kept",
+      "security": "Security events",
+      "labels": "Labels",
+      "reviews": "Access reviews",
+      "rules": "The rules it names",
+      "incidents": "Incidents"
+    }
+  },
+  "errors": {
+    "loadAccess": "Who has access could not be read",
+    "loadPasswords": "The password status could not be read",
+    "loadSignIns": "The sign-in history could not be read",
+    "loadReviews": "The access reviews could not be read",
+    "loadSecurity": "The security events could not be read",
+    "loadRetention": "How long records are kept could not be read",
+    "loadLabels": "The labels could not be read"
+  },
+  "rules": {
+    "intro": "The app uses the words of these rules. It does not make a plant meet any of them: for each, here is what the app does and what your plant must still do itself.",
+    "appDoes": "What the app does",
+    "plantDoes": "What your plant must still do",
+    "part11": {
+      "name": "21 CFR Part 11",
+      "what": "The United States FDA's rule on electronic records and electronic signatures.",
+      "app": [
+        "Keeps an audit log of who changed what and when. The app never changes an entry in it, and removes one only when it is older than the number of years your plant itself set (none by default: every entry is kept); the log then records how many went.",
+        "Asks for a person's password, and their second factor where they have one, to sign the actions your plant chooses, and keeps who signed, when and why.",
+        "Signs a person out after the idle time your plant sets, and makes passwords expire and accounts lock after failed tries, as your plant's rules say.",
+        "Can require two-factor sign-in by role or by person.",
+        "Keeps the sign-in history."
+      ],
+      "plant": [
+        "Validate the system for how you use it, and keep the papers.",
+        "Write the procedures, and train people in them.",
+        "Decide which records the rule covers and which actions must be signed.",
+        "Control who holds the server and its database: someone who holds the database can change any record, the audit log too.",
+        "Keep backups, and test that they can be restored."
+      ]
+    },
+    "tisax": {
+      "name": "TISAX",
+      "what": "The automotive industry's assessment of information security (the VDA ISA).",
+      "app": [
+        "Lets a record carry a label for how sensitive it is. A label marks a record; it blocks nothing.",
+        "Reviews access: each person, token and tablet, kept or taken away, and signed for. A signed decision to take it away takes it away.",
+        "Records security events: failed sign-ins, refused requests, changes to roles and passwords.",
+        "Says what the server reports of its encryption."
+      ],
+      "plant": [
+        "The assessment itself, with an audit provider, and the information security management it asks for.",
+        "Decide who may read labelled records: the labels stop nobody.",
+        "The network, the server's room and its encryption, and the computers people use."
+      ]
+    },
+    "iatf": {
+      "name": "IATF 16949",
+      "what": "The automotive industry's standard for quality management.",
+      "app": [
+        "Keeps each kind of record for the time your plant sets, then archives it and marks it deleted. Until the server is told otherwise, this runs as a dry run that deletes nothing.",
+        "Keeps a hold's whole record: what was held, where, what happened to it and who decided.",
+        "Where your plant asks for it, a new revision of a document is approved by someone else before it is in use, and people say they have read the version in use."
+      ],
+      "plant": [
+        "Its quality management system, its audits and its customers' own requirements.",
+        "Set how long each kind of record is kept, from those requirements.",
+        "The control plans, the approval of parts and the rest the standard asks for: the app does not hold them."
+      ]
+    }
+  },
+  "incidents": {
+    "about": "The app opens an incident from a critical security event. Acknowledge it, say what caused it and what was done, then close it.",
+    "loadFailed": "The incidents could not be read",
+    "saved": "Saved",
+    "failed": "That did not work",
+    "number": "Number",
+    "what": "What",
+    "priority": "Priority",
+    "opened": "Opened",
+    "none": "No security incidents",
+    "cause": "Cause: {{cause}}",
+    "late": "Past its time to answer",
+    "acknowledge": "Acknowledge",
+    "resolve": "Say how it was resolved",
+    "close": "Close it",
+    "rootCause": "What caused it",
+    "steps": "What was done (a line each)",
+    "preventive": "What stops it happening again (optional)",
+    "closureNotes": "Notes on closing (optional)",
+    "count_one": "{{count}} incident",
+    "count_other": "{{count}} incidents",
+    "statuses": {
+      "open": "Open",
+      "acknowledged": "Acknowledged",
+      "investigating": "Being looked into",
+      "resolved": "Resolved",
+      "closed": "Closed"
+    },
+    "priorities": {
+      "critical": "Critical",
+      "high": "High",
+      "medium": "Medium",
+      "low": "Low"
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "page": {
+    "title": "Purchase requests",
+    "ask": "Ask for something",
+    "tabs": {
+      "mine": "Mine",
+      "toApprove": "To approve",
+      "toOrder": "To order",
+      "ordered": "Ordered",
+      "all": "All"
+    },
+    "none": "Nothing here",
+    "loadFailed": "The requests could not be read"
+  },
+  "states": {
+    "asked": "Waiting for approval",
+    "approved": "Ready to order",
+    "refused": "Refused",
+    "ordered": "Ordered",
+    "received": "Arrived",
+    "cancelled": "Called off"
+  },
+  "form": {
+    "kind": "What is it?",
+    "items": "Things to buy",
+    "service": "A service",
+    "what": "What",
+    "quantity": "How many",
+    "unit": "Unit",
+    "noUnit": "No unit",
+    "price": "Price each (optional)",
+    "partNumber": "Part number (optional)",
+    "addItem": "Add another",
+    "removeItem": "Remove this item",
+    "serviceWhat": "What is done",
+    "servicePrice": "Estimated price (optional)",
+    "backBy": "Back by (optional)",
+    "why": "Why it is needed (optional)",
+    "urgency": "How soon",
+    "pick": "Pick one",
+    "bought": "Bought already for a stopped line: approve it afterwards",
+    "send": "Ask for it",
+    "cancel": "Cancel",
+    "sent": "Asked for",
+    "failed": "That could not be sent",
+    "estimate": "Estimate: {{amount}}"
+  },
+  "card": {
+    "by": "{{name}}, {{when}}",
+    "for": "For {{thing}}",
+    "estimate": "Estimate {{amount}}",
+    "approvalWhy": {
+      "amount": "Over the plant's amount",
+      "service": "A service",
+      "every": "Every request is approved",
+      "no_estimate": "No estimate given"
+    },
+    "afterBuying": "Bought already; waits for approval",
+    "approve": "Approve",
+    "refuse": "Refuse",
+    "refuseWhy": "Why it is refused",
+    "refused": "Refused: {{why}}",
+    "order": "Order it",
+    "vendor": "Vendor (optional)",
+    "orderNumber": "Order number (optional)",
+    "due": "Due (optional)",
+    "ordered": "Ordered from {{vendor}}",
+    "orderedNoVendor": "Ordered",
+    "dueOn": "due {{day}}",
+    "receive": "It has arrived",
+    "where": "Where it was put (optional)",
+    "note": "Note (optional)",
+    "arrived": "Arrived: {{where}}",
+    "arrivedNoWhere": "Arrived",
+    "cancel": "Call it off",
+    "cancelWhy": "Why (optional)",
+    "save": "Save",
+    "close": "Close",
+    "saved": "Saved",
+    "failed": "That did not work",
+    "backBy": "back by {{day}}"
+  },
+  "wait": {
+    "ask": "Ask for it",
+    "says": "{{number}}: {{state}}"
+  }
+}

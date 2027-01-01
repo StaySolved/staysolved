@@ -1,0 +1,34 @@
+{
+  "UNKNOWN": "Something went wrong. Try again.",
+  "NETWORK_ERROR": "Can't reach the server. Check the connection and try again.",
+  "SERVER_ERROR": "Something went wrong on the server. Try again.",
+  "INVALID_CREDENTIALS": "Invalid email or password",
+  "ACCOUNT_LOCKED": "Your account is locked for now. Try again later or contact your administrator.",
+  "ACCOUNT_LOCKED_ATTEMPTS": "Your account is locked after too many failed attempts. Try again later or reset your password.",
+  "ACCOUNT_NOT_VERIFIED": "Your account isn't verified yet. Contact your administrator.",
+  "ACCOUNT_DEACTIVATED": "Your account is deactivated. Contact your administrator.",
+  "NO_ROLE_ASSIGNED": "Your account has no role yet. Contact your administrator.",
+  "RATE_LIMIT_EXCEEDED": "Too many attempts. Wait a little and try again.",
+  "TOKEN_EXPIRED": "Your session ended. Sign in again.",
+  "AUTH_ERROR": "Sign in again to continue.",
+  "FORBIDDEN": "You don't have access to this.",
+  "MODULE_DISABLED": "This part of the app is switched off for your plant.",
+  "ISSUE_NOT_FOUND": "That issue no longer exists.",
+  "LINE_NOT_FOUND": "That machine no longer exists.",
+  "DEMO_LOCKED": {
+    "viewOnly": "View only on the demo. Report a problem, fix it or run a changeover to try the app.",
+    "history": "The demo plant's history is view only",
+    "uploads": "Photo uploads are off on the demo"
+  },
+  "CONFLICT": {
+    "STALE_VERSION": "Someone else just changed this. Close it and open it again to see their change, then try again.",
+    "ALREADY_RESOLVED": "This issue is already resolved. Close it and open it again to see how it was fixed.",
+    "RESOLVED_STAYS": "A resolved issue stays resolved. If the problem is back, report it again."
+  },
+  "OPTION_IN_USE": {
+    "issues": "It is used in issues, so it can't be deleted: their history needs its name. Deactivate it instead."
+  },
+  "BEYOND_YOUR_PERMISSIONS": "That reaches past what you hold: the person or role holds permissions you do not. Only someone who holds them can do this.",
+  "AI_MODEL_UNAVAILABLE": "The chosen AI model is no longer available. An administrator can pick another one in the AI settings.",
+  "AUDIT_LOG_UNAVAILABLE": "This needs its record in the audit log, and the log could not be written just now. Nothing was changed: try again in a moment, and tell your administrator if it keeps happening."
+}

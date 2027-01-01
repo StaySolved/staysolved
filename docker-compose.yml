@@ -1,0 +1,72 @@
+# StaySolved with its database: docker compose up -d   (see the README)
+#
+# Settings come from server/.env (copy server/.env.example). The values below win over
+# it where they differ: inside Docker the app always talks to this MongoDB.
+#
+# MongoDB runs as a one-node replica set, because sign-in and about 20 other actions use
+# transactions, which a standalone MongoDB refuses. Its health check starts the replica
+# set the first time.
+
+# Container logs are capped: the newest 3 files of 10 MB per service are kept, so request
+# logs (which hold visitors' addresses) can't pile up on the server.
+x-logging: &logging
+  driver: json-file
+  options:
+    max-size: "10m"
+    max-file: "3"
+
+services:
+  mongo:
+    # MONGO_IMAGE picks another MongoDB version (8.0 by default, supported until 2029; 7.0 also works; see "The processor" in the README)
+    image: ${MONGO_IMAGE:-mongo:8.0}
+    command: ["--replSet", "rs0", "--bind_ip_all"]
+    # MongoDB keeps a file open for every collection and every index: over 500 for one plant.
+    # Docker may allow a container only 1,024, and MongoDB stops when it runs out (exit code
+    # 139, "Too many open files"). 64,000 is what MongoDB asks for.
+    ulimits:
+      nofile:
+        soft: 64000
+        hard: 64000
+    volumes:
+      - mongo-data:/data/db
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "try { rs.status().ok } catch (e) { rs.initiate({ _id: 'rs0', members: [{ _id: 0, host: 'mongo:27017' }] }).ok }"]
+      interval: 5s
+      timeout: 10s
+      start_period: 20s
+      retries: 30
+    restart: unless-stopped
+    logging: *logging
+
+  app:
+    # A released version is a download (docker compose pull), built for amd64 and arm64 by
+    # .github/workflows/image.yml; build: . is used when you change the code yourself
+    # (docker compose up --build). The version is the one this code is (package.json, kept
+    # equal by tests/syntax.test.js), so checking out a release runs that release's image;
+    # STAYSOLVED_VERSION overrides it. Going back also means restoring the backup taken
+    # before the update: data changes go forward only (README, "Update and back up").
+    build: .
+    image: ${STAYSOLVED_IMAGE:-ghcr.io/staysolved/staysolved}:${STAYSOLVED_VERSION:-0.1.0}
+    env_file:
+      - path: server/.env
+        required: true
+    environment:
+      MONGO_URI: mongodb://mongo:27017/${MONGO_DB_NAME:-staysolved}?replicaSet=rs0
+      MONGO_DB_NAME: ${MONGO_DB_NAME:-staysolved}
+      NODE_ENV: production
+      PORT: "5000"
+      UPLOADS_DIR: /data/uploads
+      LOG_TO_CONSOLE: "true"
+    ports:
+      - "${STAYSOLVED_PORT:-5000}:5000"
+    volumes:
+      - uploads:/data/uploads
+    depends_on:
+      mongo:
+        condition: service_healthy
+    restart: unless-stopped
+    logging: *logging
+
+volumes:
+  mongo-data:
+  uploads:
