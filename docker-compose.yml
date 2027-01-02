@@ -46,7 +46,7 @@ services:
     # STAYSOLVED_VERSION overrides it. Going back also means restoring the backup taken
     # before the update: data changes go forward only (README, "Update and back up").
     build: .
-    image: ${STAYSOLVED_IMAGE:-ghcr.io/staysolved/staysolved}:${STAYSOLVED_VERSION:-0.1.0}
+    image: ${STAYSOLVED_IMAGE:-ghcr.io/staysolved/staysolved}:${STAYSOLVED_VERSION:-0.1.1}
     env_file:
       - path: server/.env
         required: true

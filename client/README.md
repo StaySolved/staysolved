@@ -5,7 +5,7 @@ The React app. Run it from the repository root with `npm run dev` (see the main 
 | Command | What it does |
 | --- | --- |
 | `npm start` | The development server on port 3000 (`PORT`). It forwards `/api`, `/uploads` and `/socket.io` to the server on port 5000 (`API_PROXY_TARGET`). |
-| `npm run build` | The production files in `build/`, which the server serves. |
+| `npm run build` | The production files in `build/`, which the server serves, with the demo site's public pages drawn to HTML (`scripts/prerender.mjs`). |
 | `npm test` | The client's tests (Vitest). |
 | `npx eslint src` | The linter. |
 

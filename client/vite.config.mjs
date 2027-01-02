@@ -1,7 +1,8 @@
 // client/vite.config.mjs
 // The client's build tool (Vite; Create React App was retired by the React team in 2025).
 //   npm start      the development server, port 3000 (PORT), forwarding the API to port 5000
-//   npm run build  the production files in build/, which the server serves
+//   npm run build  the production files in build/, which the server serves, and the demo
+//                  site's public pages drawn to HTML (scripts/prerender.mjs)
 //   npm test       the client's tests (Vitest)
 
 import { defineConfig, loadEnv, transformWithOxc } from 'vite';
@@ -80,7 +81,11 @@ export default defineConfig(({ mode }) => {
 
     test: {
       environment: 'jsdom',
-      globals: true
+      globals: true,
+      // The tests are about what a screen says, not how fast: on a busy machine, drawing the
+      // whole app for the first time can take longer than the usual 5 seconds
+      testTimeout: 30000,
+      hookTimeout: 30000
     }
   };
 });

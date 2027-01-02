@@ -107,8 +107,9 @@ test('the bundled database may open the files it needs', () => {
 
 // The compose files run the release this code is, so a plant that checks out a release
 // gets its image, never whatever was published last. A
-// release changes package.json's version and these defaults together.
-test('the compose files run the version this code is', () => {
+// release changes package.json's version and these defaults together. The install steps in the
+// README and on the site check out the same release.
+test('the compose files and the install steps name the version this code is', () => {
   const repo = path.join(root, '..');
   const { version } = JSON.parse(fs.readFileSync(path.join(repo, 'package.json'), 'utf8'));
   expect(JSON.parse(fs.readFileSync(path.join(root, 'package.json'), 'utf8')).version).toBe(version);
@@ -117,6 +118,17 @@ test('the compose files run the version this code is', () => {
     expect(tags.length).toBeGreaterThan(0);
     tags.forEach(tag => expect(`${name}: ${tag}`).toBe(`${name}: ${version}`));
   }
+  // (a line that says "for example" shows an update to some later release)
+  const readme = fs.readFileSync(path.join(repo, 'README.md'), 'utf8').split('\n').filter(line => !line.includes('for example')).join('\n');
+  const locales = path.join(repo, 'client', 'src', 'locales');
+  const guides = fs.readdirSync(locales).filter(code => fs.existsSync(path.join(locales, code, 'site.json')))
+    .map(code => [code, JSON.parse(fs.readFileSync(path.join(locales, code, 'site.json'), 'utf8')).installPage.cloneCommands]);
+  for (const [name, text] of [['README.md', readme], ...guides]) {
+    const tags = [...text.matchAll(/git checkout v(\d[\d.]*)/g)].map(m => m[1]);
+    expect(tags.length).toBeGreaterThan(0);
+    tags.forEach(tag => expect(`${name}: ${tag}`).toBe(`${name}: ${version}`));
+  }
+  expect(fs.readFileSync(path.join(repo, 'CHANGELOG.md'), 'utf8')).toContain(`\n## ${version}\n`);
 });
 
 // A page or a button offered to someone the server will refuse: the Safety Overview page once

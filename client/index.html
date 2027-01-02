@@ -4,7 +4,9 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#03063d" />
-    <link rel="icon" href="/favicon.ico" />
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <!-- A larger one: search engines ask for more than 48 pixels -->
+    <link rel="icon" type="image/png" sizes="192x192" href="/logo192.png" />
     <link rel="apple-touch-icon" href="/logo192.png" />
     <link rel="manifest" href="/manifest.json" />
     <!-- The server replaces the title and the staysolved-seo tag with each page's title,
@@ -13,8 +15,8 @@
     <meta name="staysolved-seo" content="" />
   </head>
   <body>
-    <noscript>StaySolved needs JavaScript to run. It's an open-source app for the plant floor: machine issues, maintenance, changeovers and quality holds.</noscript>
     <div id="root"></div>
+    <noscript>StaySolved needs JavaScript to run. It's an open-source app for the plant floor: machine issues, maintenance, changeovers and quality holds.</noscript>
     <script type="module" src="/src/index.js"></script>
   </body>
 </html>

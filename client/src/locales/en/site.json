@@ -534,7 +534,7 @@
     "installInFourSteps": "Install in four steps",
     "getTheCode": "Get the code",
     "downloadTheCode": "Download the code",
-    "cloneCommands": "git clone {{githubUrl}} staysolved\ncd staysolved\ngit checkout v0.1.0    # the latest release",
+    "cloneCommands": "git clone {{githubUrl}} staysolved\ncd staysolved\ngit checkout v0.1.1    # the latest release",
     "setYourSecret": "Set your secret",
     "copyTheSettingsFileThen": "Copy the settings file, then set",
     "inItToALong": "in it to a long random string. Everything else is optional.",
@@ -604,6 +604,6 @@
     "installGuide": "Install guide",
     "agpl30": "AGPL-3.0",
     "copied": "Copied",
-    "privacy": "Privacy on this demo: to keep it running and safe, the server logs each request's address and browser and keeps only its latest logs (30 MB at most). What you type is shared with other visitors and deleted every night, so don't enter personal information. Questions: {{email}}."
+    "privacy": "Privacy on this demo: to keep it running and safe, the server logs each request's address and browser and keeps only its latest logs (30 MB at most). Once a night it counts the visits in those logs and keeps only the totals: how many visits and demo sign-ins, from which sites or shared links, and which search engines and AI assistants came by. What you type is shared with other visitors and deleted every night, so don't enter personal information. Questions: {{email}}."
   }
 }

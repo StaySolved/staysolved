@@ -1,6 +1,6 @@
 // client/src/App.js 
 
-import React, { useState, useEffect, useCallback, lazy, Suspense } from 'react';
+import React, { useState, useEffect, useCallback, useRef, lazy, Suspense } from 'react';
 import { BrowserRouter as Router, Route, Routes, Navigate, useLocation } from 'react-router-dom';
 import styled from 'styled-components';
 import { HelmetProvider } from 'react-helmet-async';
@@ -10,6 +10,7 @@ import { clearPermissionCache } from './utils/permissions';
 import { clearApiCache } from './utils/apiUtils';
 import { processUserObject } from './utils/userShape';
 import { canOpenPage, startPageFor } from './utils/menus';
+import { openedOnPublicPage, siteKind } from './utils/site';
 import { 
   api
 } from './utils/apiClient';
@@ -28,8 +29,9 @@ import PAGES from './pages';
 import IdleTimeoutWarning from './components/app/common/IdleTimeoutWarning';
 import { LoadingSpinner as CommonLoadingSpinner, EmptyState, Button } from './components/app/common';
 import './App.css';
-// The demo site's front page loads with the app, so it shows at once (no second download)
+// The demo site's public pages load with the app, so they show at once (no second download)
 import LandingPage from './components/landing/LandingPage';
+import InstallPage from './components/landing/InstallPage';
 import DemoViewOnlyBanner from './components/app/DemoViewOnlyBanner';
 import TestCopyBar from './components/app/TestCopyBar';
 import HeldStrip from './components/app/HeldStrip';
@@ -39,7 +41,6 @@ import AppTour from './components/app/Tour/AppTour';
 import { endAppTour } from './utils/appTour';
 
 // The app's own pages are in pages.js, by the names the modules declare; these stand outside them
-const InstallPage = lazy(() => import('./components/landing/InstallPage'));
 const DisplaySignIn = lazy(() => import('./components/app/DisplaySignIn'));
 const TabletRegister = lazy(() => import('./components/app/TabletRegister'));
 const Login = lazy(() => import('./components/app/Login'));
@@ -237,7 +238,9 @@ AuthenticatedLayout.propTypes = {
  */
 const RootRoute = ({ user }) => {
   const { demoMode } = usePlantSettings();
-  if (!user || demoMode) return <LandingPage />;
+  // (the server's tag too: the settings that say demoMode come after the sign-in check, and
+  // the page a visitor is reading must not go away for them)
+  if (!user || demoMode || siteKind() === 'demo') return <LandingPage />;
   return <StartRoute user={user} />;
 };
 
@@ -415,6 +418,10 @@ const App = () => {
   const [authError, setAuthError] = useState(null);
   const [authRetryCount, setAuthRetryCount] = useState(0);
   const [authRetryCountdown, setAuthRetryCountdown] = useState(0);
+  // Opened on the demo site's front page or install guide: no waiting for the sign-in check
+  const [publicFirst] = useState(openedOnPublicPage);
+  // Someone signed in on this page already, so a slower answer to that check is an old one
+  const signedInHere = useRef(false);
 
   // ============= USER MANAGEMENT =============
 
@@ -426,6 +433,7 @@ const App = () => {
 
     try {
       const processedUser = processUserObject(userData);
+      signedInHere.current = true;
       setUser(processedUser);
       
       // Clear permission cache for new user, and answers fetched as the last one
@@ -462,7 +470,8 @@ const App = () => {
 
         // Check if we have any auth cookies by trying to fetch user
         const response = await api.auth.me();
-        
+        if (signedInHere.current) return;
+
         if (response?.data?.user) {
           updateUser(response.data.user);
         } else {
@@ -470,6 +479,7 @@ const App = () => {
         }
 
       } catch (error) {
+        if (signedInHere.current) return;
         // 401 errors are expected when not logged in - not an error condition
         if (error.status === 401) {
           setUser(null);
@@ -535,7 +545,7 @@ const App = () => {
 
   // ============= LOADING STATE =============
 
-  if (loading) {
+  if (loading && !publicFirst) {
     return (
       <AppThemeProvider>
         <LoadingSpinner message={i18n.t('nav:app.initializing')} />
@@ -545,7 +555,7 @@ const App = () => {
 
   // ============= ERROR STATE =============
 
-  if (authError && !user) {
+  if (authError && !user && !publicFirst) {
     const isServer = authError.type === 'server';
 
     return (

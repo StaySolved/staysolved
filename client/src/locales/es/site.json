@@ -534,7 +534,7 @@
     "installInFourSteps": "Instálalo en cuatro pasos",
     "getTheCode": "Descarga el código",
     "downloadTheCode": "Descargar el código",
-    "cloneCommands": "git clone {{githubUrl}} staysolved\ncd staysolved\ngit checkout v0.1.0    # la versión más reciente",
+    "cloneCommands": "git clone {{githubUrl}} staysolved\ncd staysolved\ngit checkout v0.1.1    # la versión más reciente",
     "setYourSecret": "Pon tu clave secreta",
     "copyTheSettingsFileThen": "Copia el archivo de configuración y luego pon",
     "inItToALong": "en una cadena larga y al azar. Lo demás es opcional.",
@@ -604,6 +604,6 @@
     "installGuide": "Guía de instalación",
     "agpl30": "AGPL-3.0",
     "copied": "Copiado",
-    "privacy": "Privacidad en esta demo: para mantenerla en marcha y segura, el servidor registra la dirección y el navegador de cada solicitud y guarda solo sus registros más recientes (30 MB como máximo). Lo que escribes lo ven otros visitantes y se borra cada noche, así que no ingreses datos personales. Preguntas: {{email}}."
+    "privacy": "Privacidad en esta demo: para mantenerla en marcha y segura, el servidor registra la dirección y el navegador de cada solicitud y guarda solo sus registros más recientes (30 MB como máximo). Una vez por noche cuenta las visitas que hay en esos registros y guarda solo los totales: cuántas visitas y entradas a la demo, desde qué sitios o enlaces compartidos, y qué buscadores y asistentes de IA pasaron. Lo que escribes lo ven otros visitantes y se borra cada noche, así que no ingreses datos personales. Preguntas: {{email}}."
   }
 }

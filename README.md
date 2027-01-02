@@ -4,7 +4,7 @@
 
 [Live demo](https://staysolved.com) · [Install](#install-with-docker) · [Features](#what-it-does) · [Not there yet](#not-there-yet) · [Licence: AGPL-3.0](LICENSE)
 
-**0.1.0 is the first public release.** Every picture and number here comes from simulated demo plants. Start with one line, beside what you use now.
+**The first public release was on January 1, 2027.** Every picture and number here comes from simulated demo plants. Start with one line, beside what you use now.
 
 ![The machine board: three lines with their open problems](client/public/demo/cookie/board.jpg)
 
@@ -63,7 +63,7 @@ You need a computer with [Docker](https://docs.docker.com/get-docker/), Docker C
 ```sh
 git clone https://github.com/staysolved/staysolved.git staysolved
 cd staysolved
-git checkout v0.1.0           # the latest release (Releases on GitHub lists them)
+git checkout v0.1.1           # the latest release (Releases on GitHub lists them)
 cp server/.env.example server/.env
 openssl rand -hex 32          # makes a long random secret: copy it
 nano server/.env              # paste that after JWT_SECRET= and save (any text editor will do)
@@ -203,7 +203,7 @@ Every page of a test copy says TEST COPY, and it sends nothing to a chat channel
 ```sh
 git clone https://github.com/staysolved/staysolved.git staysolved-test
 cd staysolved-test
-git checkout v0.1.0                           # the release you run, or the one to try
+git checkout v0.1.1                           # the release you run, or the one to try
 cp ../staysolved/server/.env server/.env      # the same secret, or the saved keys can't be read
 echo "TEST_COPY=true" >> server/.env
 printf 'COMPOSE_PROJECT_NAME=staysolved-test\nSTAYSOLVED_PORT=5001\n' > .env
@@ -292,7 +292,7 @@ On a Linux server with [Node.js 24](https://nodejs.org) and [MongoDB 8](https://
    ```sh
    sudo git clone https://github.com/staysolved/staysolved.git /opt/staysolved
    sudo chown -R "$USER": /opt/staysolved && cd /opt/staysolved
-   git checkout v0.1.0                  # the latest release
+   git checkout v0.1.1                  # the latest release
    npm ci --prefix server --omit=dev
    npm ci --prefix client
    npm run build --prefix client

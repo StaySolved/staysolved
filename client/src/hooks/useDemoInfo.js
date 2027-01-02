@@ -8,6 +8,11 @@ import { api } from '../utils/apiClient';
 
 let demoRequest = null;
 
+/** Ask again the next time (a test starts with nothing kept from the one before it) */
+export function clearDemoInfo() {
+  demoRequest = null;
+}
+
 export function useDemoInfo() {
   const [demo, setDemo] = useState(null);
   useEffect(() => {

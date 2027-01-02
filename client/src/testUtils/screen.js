@@ -38,6 +38,7 @@ import { clearProblemsCache } from '../hooks/useProblemsCache';
 import { clearFormsCache } from '../hooks/useFormSetup';
 import { clearCallKindsCache } from '../hooks/useCallKinds';
 import { clearListsCache } from '../hooks/useList';
+import { clearDemoInfo } from '../hooks/useDemoInfo';
 
 const clean = text => (text || '').replace(/\s+/g, ' ').trim();
 
@@ -58,6 +59,7 @@ export function createScreen() {
   clearFormsCache();
   clearCallKindsCache();
   clearListsCache();
+  clearDemoInfo();
   const container = document.createElement('div');
   document.body.appendChild(container);
   const root = createRoot(container);

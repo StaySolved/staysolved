@@ -7,8 +7,9 @@
 // don't run JavaScript, so this is the only way their previews show the right text.
 //
 // Only the public pages of the demo site (DEMO_MODE, a simulator database) can be
-// indexed: the landing page and the install guide. Everything else, and every page of a
-// plant's own install, says noindex, and robots.txt keeps crawlers out.
+// indexed: the landing page and the install guide. Every other page says noindex, which a
+// crawler can only read on a page it may open, so the demo site's robots.txt lets it in.
+// A plant's own install keeps crawlers out altogether.
 
 const { APP_NAME } = require('../constants/app');
 const { isDemoMode } = require('../config/demoMode');
@@ -119,19 +120,24 @@ function headTags(pagePath, req) {
   };
 }
 
-/** robots.txt: the demo site's public pages only; nothing on a plant's own install */
+// What the public pages ask the server for as they open (App.js, useDemoInfo.js). A crawler
+// that may not ask draws the page without the answer; a test holds the two together
+// (client/src/publicPages.test.js, tests/site.test.js)
+const PUBLIC_API = ['/api/demo', '/api/auth/me'];
+
+/**
+ * robots.txt: nothing on a plant's own install. On the demo site everything but the API,
+ * so the sitemap, the icons and a shared link with ?utm_source=... on its end are open too,
+ * and the app's other pages say noindex themselves.
+ */
 function robotsTxt(req) {
   if (!isDemoMode()) return 'User-agent: *\nDisallow: /\n';
   return [
     'User-agent: *',
-    'Allow: /$',
-    ...Object.keys(PUBLIC_PAGES).filter(p => p !== '/').map(p => `Allow: ${p}$`),
-    // What the public pages need to render: scripts, images and the demo's plant list
-    'Allow: /static/',
-    'Allow: /demo/',
-    `Allow: ${OG_IMAGE}`,
-    'Allow: /api/demo$',
-    'Disallow: /',
+    ...PUBLIC_API.map(p => `Allow: ${p}$`),
+    'Disallow: /api/',
+    'Disallow: /uploads/',
+    'Disallow: /socket.io/',
     '',
     `Sitemap: ${siteUrl(req)}/sitemap.xml`,
     ''

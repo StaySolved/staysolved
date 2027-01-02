@@ -45,13 +45,15 @@ export { useDemoInfo } from '../../hooks/useDemoInfo';
 
 /**
  * Shows a public page only on the demo site; a plant's own install goes to sign-in.
- * The server's tag answers at once; without it (the development server) the page
- * waits for /api/demo.
+ * The server's tag answers at once, and it is the last word: while the plants are loaded
+ * afresh at night, or when a request is lost, /api/demo says there is no demo, and the page
+ * stays all the same (its role buttons wait). Without the tag (the development server) the
+ * page waits for /api/demo.
  */
 export function PublicOnly({ demo, children }) {
   const { t } = useTranslation('site');
   const kind = siteKind();
-  if (kind === 'install' || (demo && !demo.enabled)) return <Navigate to="/login" replace />;
+  if (kind === 'install' || (kind !== 'demo' && demo && !demo.enabled)) return <Navigate to="/login" replace />;
   if (kind !== 'demo' && !demo) return <LoadingSpinner message={t('siteLayout.loading')} />;
   // The public pages have their own design and stay light whatever the app's theme
   return <LightOnly>{children}</LightOnly>;
